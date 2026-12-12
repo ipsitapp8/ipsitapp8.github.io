@@ -1,0 +1,21 @@
+<svg viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line drawing of a small ice cream shop with a striped awning, a sign and a chalkboard" fill="none" stroke="#0a0a0a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="130" y="40" width="170" height="62" rx="10" fill="#fff"/>
+<text x="215" y="68" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="20" font-weight="700" fill="#0a0a0a" stroke="none">The Gemara</text>
+<text x="215" y="88" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="13" fill="#0a0a0a" stroke="none">Ice Cream Shop</text>
+<path d="M92 118h236l8 38H84z" fill="#f0eee8"/>
+<path d="M126 118l-6 38M164 118l-3 38M203 118v38M242 118l3 38M281 118l6 38" stroke-width="1.6"/>
+<path d="M84 156a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0z" fill="#fff"/>
+<path d="M100 186v112h220V186M100 298h220"/>
+<rect x="116" y="196" width="108" height="64" fill="#fff"/>
+<path d="M116 228h108M170 196v64" stroke-width="1.4"/>
+<path d="M126 252c8-14 24-14 32 0M180 252c8-14 24-14 32 0" stroke-width="1.6"/>
+<rect x="248" y="196" width="56" height="102" fill="#fff"/>
+<circle cx="257" cy="250" r="2.5" fill="#0a0a0a"/>
+<path d="M276 196v102M248 246h56" stroke-width="1.2"/>
+<path d="M332 232h58l-6 66h-46z" fill="#fff"/>
+<path d="M361 252a9 9 0 1 1 0 .1M352 270l9 18 9-18z" stroke-width="1.8"/>
+<path d="M60 250c-14 6-22 20-18 48h40c4-28-6-42-22-48z" fill="#f0eee8"/>
+<path d="M60 250c-6 14-6 30-2 48M60 250c10 12 14 28 12 48" stroke-width="1.4"/>
+<path d="M44 298h42l-4 18H48z" fill="#fff"/>
+<path d="M70 312h290" stroke-width="1.6"/>
+</svg>
