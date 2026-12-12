@@ -1,0 +1,29 @@
+title: Ice Cream Shop Controls
+metadata:
+  id: icecream-controls
+  type: ControlCatalog
+  gemara-version: "1.1.0"
+  version: "1.0.0"
+  description: The rules the shop can actually check.
+  author:
+    id: scoop-team
+    name: The Scoop Team
+    type: Human
+  applicability-groups:
+    - id: shop
+      title: Shop
+      description: The shop counter and freezers.
+groups:
+  - id: cold
+    title: Keeping Things Cold
+    description: Freezer rules.
+controls:
+  - id: COLD-01
+    group: cold
+    title: Freezer stays cold
+    objective: Keep the ice cream frozen solid.
+    assessment-requirements:
+      - id: COLD-01.AR01
+        text: The freezer MUST stay at or below -18 degrees Celsius.
+        applicability:
+          - shop

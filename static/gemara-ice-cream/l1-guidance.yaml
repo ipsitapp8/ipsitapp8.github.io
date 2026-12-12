@@ -1,0 +1,21 @@
+title: Ice Cream Shop Food Safety Guidance
+metadata:
+  id: icecream-guidance
+  type: GuidanceCatalog
+  gemara-version: "1.1.0"
+  version: "1.0.0"
+  description: Friendly advice for keeping ice cream safe to eat.
+  author:
+    id: scoop-team
+    name: The Scoop Team
+    type: Human
+type: Best Practice
+groups:
+  - id: cold
+    title: Keeping Things Cold
+    description: Advice about temperature.
+guidelines:
+  - id: GUIDE-COLD-01
+    title: Keep the freezer cold
+    group: cold
+    objective: Ice cream stays frozen so it stays safe.

@@ -397,3 +397,16 @@ select:focus-visible, #q:focus-visible { outline: 2px solid var(--ink); outline-
 .afoot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 1rem; color: var(--muted); font-size: .88rem; }
 .aarr { font-size: 1.3rem; color: var(--ink); transition: transform .25s var(--ease); }
 .acard:hover .aarr { transform: translateX(5px); }
+
+/* ---- layer explorer (Gemara ice cream article) ---- */
+.layers { margin: 1.6rem 0 2rem; }
+.layer-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.layer-tabs button { font: 600 .9rem var(--mono); width: 44px; height: 44px; background: var(--bg); color: var(--ink); border: 1px solid var(--ink); cursor: pointer; transition: background .15s, color .15s, transform .15s; }
+.layer-tabs button:hover { transform: translateY(-2px); }
+.layer-tabs button[aria-selected="true"] { background: var(--ink); color: #fff; }
+.layer-panel { border: 1px solid var(--ink); background: #fff; padding: 6px 22px 14px; margin-bottom: 14px; }
+.layer-panel h3 { margin-top: .4rem; }
+.layer-panel .kid { font: italic 600 1.25rem/1.4 var(--serif); margin: 1rem 0 .2rem; }
+.gtag { display: inline-block; font: 600 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; background: var(--soft); border: 1px solid var(--hair); padding: 1px 8px; margin-right: 6px; }
+.js .layer-panel:not(.on) { display: none; }
+.js .layer-panel.on { animation: pagein .3s var(--ease) both; }

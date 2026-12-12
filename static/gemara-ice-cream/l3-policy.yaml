@@ -1,0 +1,61 @@
+title: Ice Cream Shop Safety Policy
+metadata:
+  id: icecream-policy
+  type: Policy
+  gemara-version: "1.1.0"
+  version: "1.0.0"
+  description: The rules our shop promises to follow.
+  author:
+    id: scoop-team
+    name: The Scoop Team
+    type: Human
+  mapping-references:
+    - id: icecream-controls
+      title: Ice Cream Shop Controls
+      version: "1.0.0"
+stakeholders:
+  parties:
+    - id: shop-owner
+      name: Shop Owner
+      type: Human
+      contact:
+        name: Shop Owner
+        affiliation: The Scoop Shop
+  roles:
+    - id: owner
+      title: Shop Owner
+  assignments:
+    - role-id: owner
+      party-ids: [shop-owner]
+contacts:
+  responsible:
+    - owner
+  accountable:
+    - owner
+scope:
+  in:
+    technologies:
+      - Freezers
+imports:
+  catalogs:
+    - reference-id: icecream-controls
+adherence:
+  evaluation-methods:
+    - id: EM-THERMOMETER
+      type: Behavioral
+      mode: Automated
+      required: true
+      description: A thermometer checks the freezer.
+  assessment-plans:
+    - id: AP-COLD-01
+      requirement-id: COLD-01.AR01
+      frequency: every morning
+      evaluation-methods:
+        - id: EM-THERMOMETER
+          type: Behavioral
+          mode: Automated
+  enforcement-methods:
+    - id: EM-ALARM
+      type: Remediation
+      mode: Automated
+      description: Sound the alarm and move the ice cream.

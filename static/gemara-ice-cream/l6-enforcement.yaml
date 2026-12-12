@@ -1,0 +1,45 @@
+metadata:
+  id: icecream-enforcement-001
+  type: EnforcementLog
+  gemara-version: "1.1.0"
+  version: "1.0.0"
+  description: What the shop did after the freezer check failed.
+  author:
+    id: alarm-bot
+    name: Alarm Bot
+    type: Software
+  mapping-references:
+    - id: icecream-policy
+      title: Ice Cream Shop Safety Policy
+      version: "1.0.0"
+    - id: icecream-eval-001
+      title: Morning freezer check
+      version: "1.0.0"
+disposition: Enforced
+target:
+  id: freezer-1
+  name: Main Freezer
+  type: Software
+actions:
+  - disposition: Enforced
+    method:
+      reference-id: icecream-policy
+      entry-id: EM-ALARM
+    message: Sounded the alarm and moved the ice cream to freezer 2
+    start: "2026-12-12T08:01:00Z"
+    end: "2026-12-12T08:05:00Z"
+    steps:
+      - alarm.sound
+      - staff.moveIceCream
+    justification:
+      assessments:
+        - result: Failed
+          requirement:
+            reference-id: icecream-controls
+            entry-id: COLD-01.AR01
+          plan:
+            reference-id: icecream-policy
+            entry-id: AP-COLD-01
+          log:
+            reference-id: icecream-eval-001
+            entry-id: COLD-01

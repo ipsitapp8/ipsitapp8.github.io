@@ -1,0 +1,50 @@
+metadata:
+  id: icecream-audit-001
+  type: AuditLog
+  gemara-version: "1.1.0"
+  version: "1.0.0"
+  description: The health inspector's visit.
+  author:
+    id: inspector
+    name: The Health Inspector
+    type: Human
+  mapping-references:
+    - id: icecream-policy
+      title: Ice Cream Shop Safety Policy
+      version: "1.0.0"
+    - id: icecream-eval-001
+      title: Morning freezer check
+      version: "1.0.0"
+    - id: icecream-enforcement-001
+      title: Enforcement log
+      version: "1.0.0"
+target:
+  id: scoop-shop
+  name: The Scoop Shop
+  type: Software
+summary: The freezer failed once, but the shop reacted fast and fixed it.
+criteria:
+  - reference-id: icecream-policy
+    remarks: The rules the shop promised to follow.
+results:
+  - id: AR-COLD-01
+    title: Freezer problem caught and fixed
+    type: Observation
+    description: The morning check found a warm freezer and the alarm plan ran within five minutes.
+    criteria-reference:
+      reference-id: icecream-policy
+      entries:
+        - reference-id: COLD-01
+    evidence:
+      - id: EV-COLD-01
+        type: EvaluationLog
+        description: The morning freezer check
+        collected-at: "2026-12-12T08:00:00Z"
+        source:
+          reference-id: icecream-eval-001
+      - id: EV-COLD-02
+        type: EnforcementLog
+        description: What the shop did about it
+        collected-at: "2026-12-12T08:05:00Z"
+        source:
+          reference-id: icecream-enforcement-001
