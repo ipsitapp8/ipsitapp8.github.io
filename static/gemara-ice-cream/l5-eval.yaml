@@ -1,0 +1,35 @@
+metadata:
+  id: icecream-eval-001
+  type: EvaluationLog
+  gemara-version: "1.1.0"
+  version: "1.0.0"
+  description: Morning freezer check.
+  author:
+    id: thermometer-bot
+    name: Thermometer Bot
+    type: Software
+result: Failed
+target:
+  id: freezer-1
+  name: Main Freezer
+  type: Software
+evaluations:
+- name: freezer temperature
+  control:
+    reference-id: icecream-controls
+    entry-id: COLD-01
+  result: Failed
+  message: Too warm
+  assessment-logs:
+  - requirement:
+      entry-id: COLD-01.AR01
+    description: Check the freezer is at or below -18 C.
+    result: Failed
+    message: Freezer read -10 C
+    applicability:
+    - shop
+    steps:
+    - thermometer.readFreezer
+    steps-executed: 1
+    start: 2026-12-12T08:00:00Z
+    end: 2026-12-12T08:00:01Z

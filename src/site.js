@@ -323,3 +323,16 @@
 
   reveal(); countUp(); progress(); menu(); scrollSpy(); contributions(); carousel(); live();
 })();
+
+// Gemara layer explorer: tap a number to show that layer's panel (all panels stay visible without JS)
+(function () {
+  const root = document.getElementById("layers");
+  if (!root) return;
+  const tabs = [...root.querySelectorAll("[role=tab]")], panels = [...root.querySelectorAll(".layer-panel")];
+  const show = (n) => {
+    tabs.forEach((t) => t.setAttribute("aria-selected", String(t.dataset.layer === n)));
+    panels.forEach((p) => p.classList.toggle("on", p.dataset.layer === n));
+  };
+  tabs.forEach((t) => t.addEventListener("click", () => show(t.dataset.layer)));
+  show("1");
+})();
