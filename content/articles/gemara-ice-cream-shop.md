@@ -6,10 +6,9 @@ cta: Explore the 7 Layers|#layers
 description: What Gemara actually is, in words a five-year-old could follow, for contributors who are new to it. Every example file is real and passes the Gemara schema.
 date: 2026-12-13
 status: draft
+chips: Written by a newcomer, not a maintainer|All 6 example files pass cue vet
 project: gemaraproj
 ---
-> I am a newcomer contributor, not a Gemara maintainer. The example files were validated with `cue vet` against the `gemaraproj/gemara` schemas at `main`, and the seven-layer wording follows the [model pages](https://gemara.openssf.org/model/). Check the sources before relying on a detail.
-
 ## The one-sentence version
 
 **Gemara lets a team write down its rules, and what happened when it checked them, in a form a computer can read.**
@@ -196,6 +195,10 @@ The six files live next to this page, so you can download them and run the comma
 You need the [`gemaraproj/gemara`](https://github.com/gemaraproj/gemara) repository checked out and `cue` installed. Run the command from the repository root.
 
 Try changing a number, breaking a field name, or deleting a required line, and read what CUE says. That is the fastest way to learn what Gemara expects.
+
+## How I checked this
+
+I am a newcomer contributor, not a Gemara maintainer. I validated the six example files with `cue vet` against the `gemaraproj/gemara` schemas at `main`, and the wording of the seven layers follows the [model pages](https://gemara.openssf.org/model/). Gemara moves quickly, so check the linked sources before relying on a detail.
 
 ## Where to go next
 
