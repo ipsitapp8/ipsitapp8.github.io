@@ -339,7 +339,7 @@ ${a.meta.cta ? `<a class="btn-dark" href="${esc(a.meta.cta.split("|")[1])}">${es
 </div><div class="art-hero-art">${heroSvg}</div></div>` : `<p class="acat reveal" style="margin-top:2.4rem">${esc(a.meta.category || "Article")}<span class="dot">&middot;</span>${a.minutes} min read${a.meta.date ? `<span class="dot">&middot;</span>${fmtDate(a.meta.date)}` : ""}${draft ? `<span class="tag closed">draft</span>` : ""}</p>
 <h1 class="article-title reveal">${esc(a.meta.title)}</h1>
 ${a.meta.description ? `<p class="lede reveal">${esc(a.meta.description)}</p>` : ""}`}
-${draft ? `<p class="draft reveal"><span class="ico" aria-hidden="true">i</span>Draft: not yet reviewed by the project's maintainers, and not published anywhere else. Check the linked sources before relying on a detail.</p>` : ""}
+${heroSvg ? `<ul class="chips reveal">${[draft ? "Draft, not reviewed by maintainers yet" : "", `${a.minutes} min read`, a.meta.date ? fmtDate(a.meta.date) : "", ...(a.meta.chips ? a.meta.chips.split("|") : [])].filter(Boolean).map((c) => `<li>${esc(c.trim())}</li>`).join("")}</ul>` : draft ? `<p class="draft reveal">Draft: not yet reviewed by the project's maintainers, and not published anywhere else. Check the linked sources before relying on a detail.</p>` : ""}
 <article class="prose article" id="article">${marked.parse(a.body)}</article>
 ${project ? `<p class="reveal"><a class="more" href="../../orgs/${slug(project)}/index.html">${esc(orgName(project))}: contributions and notes &#8594;</a></p>` : ""}`;
   write(`dist/articles/${a.slug}/index.html`,
