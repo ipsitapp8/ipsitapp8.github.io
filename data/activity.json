@@ -1,0 +1,2176 @@
+{
+  "user": "ipsitapp8",
+  "fetched": "2026-12-11T15:58:29.936Z",
+  "items": [
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "gemaraproj/gemara",
+      "number": 710,
+      "title": "chore(deps): point dependabot at cmd and test go modules",
+      "url": "https://github.com/gemaraproj/gemara/pull/710",
+      "date": "2026-12-10T14:01:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-contrib",
+      "number": 172,
+      "title": "fix(instrumentation/openai): guard StreamingReader against a concurrent Close/Read race",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib/pull/172",
+      "date": "2026-12-10T15:23:44Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 2846,
+      "title": "fix(master): keep both names when renaming one hard link onto another (#2845)",
+      "url": "https://github.com/CurvineIO/curvine/pull/2846",
+      "date": "2026-12-10T08:49:45Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "gemaraproj/gemara",
+      "number": 684,
+      "title": "fix(release): check out the release tag in publish-cue",
+      "url": "https://github.com/gemaraproj/gemara/pull/684",
+      "date": "2026-12-09T17:42:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 2822,
+      "title": "fix(master): build from_sorted children as the NamedChild set (#2821)",
+      "url": "https://github.com/CurvineIO/curvine/pull/2822",
+      "date": "2026-12-07T03:51:57Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 2813,
+      "title": "fix(master): reject block size and replicas an inode cannot store (#2812)",
+      "url": "https://github.com/CurvineIO/curvine/pull/2813",
+      "date": "2026-12-06T12:22:54Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 2809,
+      "title": "fix(worker): keep newer entries when re-queuing a failed block report (#2564)",
+      "url": "https://github.com/CurvineIO/curvine/pull/2809",
+      "date": "2026-12-06T12:10:56Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-contrib",
+      "number": 160,
+      "title": "fix(instrumentation/database/sql): failed spans have no error.type",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib/pull/160",
+      "date": "2026-12-09T12:50:49Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1967,
+      "title": "docs: say that add_file file must stay inside the rule package directory",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1967",
+      "date": "2026-12-09T12:52:37Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 55,
+      "title": "New black UI, dashboard report and Vultr update script",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/55",
+      "date": "2026-12-03T20:10:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 48,
+      "title": "What-if: four distinct workflows for the four starting options",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/48",
+      "date": "2026-11-27T08:56:55Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 47,
+      "title": "Analyses: keep working when the AI provider is rate limited or down",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/47",
+      "date": "2026-11-26T17:27:28Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 43,
+      "title": "Fix analyses ending in an internal error when a result contains NaN",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/43",
+      "date": "2026-11-26T11:00:37Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 41,
+      "title": "Fix missing Copilot history migration and outdated Root cause tests",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/41",
+      "date": "2026-11-26T09:13:32Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 40,
+      "title": "Root cause: slim title on results steps",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/40",
+      "date": "2026-11-25T18:52:29Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 39,
+      "title": "Root cause: split into Ask, Findings, Evidence and History steps",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/39",
+      "date": "2026-11-25T18:28:47Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 38,
+      "title": "Feature/home scroll motion",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/38",
+      "date": "2026-11-25T18:02:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 37,
+      "title": "Feature/home scroll motion",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/37",
+      "date": "2026-11-25T16:04:32Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 36,
+      "title": "Fix analyses failing on Gemini 3, restyle site to the workbench theme…",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/36",
+      "date": "2026-11-25T11:48:40Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-contrib",
+      "number": 63,
+      "title": "fix(instrumentation/database/sql): read the first host and the query host from PostgreSQL DSNs",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib/pull/63",
+      "date": "2026-12-01T09:23:03Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 35,
+      "title": "Home: Root-cause card design and reveal-as-you-scroll timeline",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/35",
+      "date": "2026-11-20T12:59:44Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 34,
+      "title": "Hide datasets whose file is gone from the What-if dataset list",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/34",
+      "date": "2026-11-20T12:59:26Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 33,
+      "title": "What-if: Root-cause card design for the Domain and Starting point boxes",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/33",
+      "date": "2026-11-20T04:57:46Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 32,
+      "title": "Restore saved uploads by file name across machines",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/32",
+      "date": "2026-11-19T19:17:36Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 31,
+      "title": "What-if: universal scenario engine and redesigned result view",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/31",
+      "date": "2026-11-19T08:47:35Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 30,
+      "title": "Root-cause page: workbench layout (this page only)",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/30",
+      "date": "2026-11-18T17:43:47Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 27,
+      "title": "Keep uploaded files in the database so deploys don't lose them",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/27",
+      "date": "2026-11-17T08:14:12Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 26,
+      "title": "Fix 'Permission denied' when the unsafe sandbox runner opens its script",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/26",
+      "date": "2026-11-17T04:34:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 25,
+      "title": "Land on Home after signing in or entering a workspace",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/25",
+      "date": "2026-11-17T02:59:38Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 24,
+      "title": "Default the Critic to Groq; readable Analyses progress ring",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/24",
+      "date": "2026-11-16T21:00:07Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 22,
+      "title": "Deep-indigo site skin, full-page Home hero, WebGL landing page",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/22",
+      "date": "2026-11-16T17:18:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 20,
+      "title": "Home hero: raw data dots evaluated into a blob",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/20",
+      "date": "2026-11-16T03:17:00Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 18,
+      "title": "Make the Home page dynamic",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/18",
+      "date": "2026-11-15T21:15:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 16,
+      "title": "Rename project to Silt in README and Space metadata",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/16",
+      "date": "2026-11-15T13:34:06Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 15,
+      "title": "What-if phases 4 and 5: reopen/edit, recalculation on new data, hardening",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/15",
+      "date": "2026-11-15T08:46:50Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 14,
+      "title": "Feature/whatif phase3",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/14",
+      "date": "2026-11-15T13:34:25Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 13,
+      "title": "What-if Phase 5: rebase on new data, evidence context seal, e2e/security/performance tests (depends on #12)",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/13",
+      "date": "2026-11-15T06:17:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 12,
+      "title": "What-if Phase 4: reopen/edit, rename, duplicate, data-status warnings, comparison, export",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/12",
+      "date": "2026-11-15T06:17:35Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 11,
+      "title": "What-if Phase 3: shared service, plain-language entry, explanations, calculation evidence",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/11",
+      "date": "2026-11-15T00:25:00Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 10,
+      "title": "What-if: decision engine (Monte Carlo, goal seek, custom models, periods, segments, heatmaps)",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/10",
+      "date": "2026-11-14T06:37:02Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "project-stacker/stacker",
+      "number": 817,
+      "title": "docs: fix incorrect examples in hacking guide",
+      "url": "https://github.com/project-stacker/stacker/pull/817",
+      "date": "2026-11-24T04:29:28Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 1770,
+      "title": "test(fsck): use accepted worker intervals in the lost-replica scenario (#1755)",
+      "url": "https://github.com/CurvineIO/curvine/pull/1770",
+      "date": "2026-10-18T11:37:19Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 1766,
+      "title": "fix(master): aggregate compat_client_verdict by client release version (#1764)",
+      "url": "https://github.com/CurvineIO/curvine/pull/1766",
+      "date": "2026-10-18T09:26:11Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 1759,
+      "title": "fix(master): ignore a resent batch of a completed full block report (#1758)",
+      "url": "https://github.com/CurvineIO/curvine/pull/1759",
+      "date": "2026-10-17T11:27:33Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1501,
+      "title": "docs: fix stale paths, links and make targets in READMEs and guides",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1501",
+      "date": "2026-10-30T18:48:50Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 1750,
+      "title": "fix(worker): retry failed full block report batches (#1714)",
+      "url": "https://github.com/CurvineIO/curvine/pull/1750",
+      "date": "2026-10-15T07:50:01Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 3,
+      "title": "Revert \"Add hardened sandbox, durable jobs, evidence and analytics platform f…\"",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/3",
+      "date": "2026-10-11T18:05:12Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 1,
+      "title": "Add sharing, insights, alerts, chat and correlation explorer",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/1",
+      "date": "2026-10-10T05:53:28Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1461,
+      "title": "fix(instrumentation/net/http): client hook writes trace headers into the caller's request",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1461",
+      "date": "2026-10-13T16:33:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1449,
+      "title": "fix(cmd/otelc): --profile-summary skips or fails on profile paths with glob characters",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1449",
+      "date": "2026-10-15T05:36:22Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "nishantbkl3345-ship-it/Agentic-hackaton",
+      "number": 5,
+      "title": "Multiplayer rebuild",
+      "url": "https://github.com/nishantbkl3345-ship-it/Agentic-hackaton/pull/5",
+      "date": "2026-09-27T17:42:57Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "nishantbkl3345-ship-it/Agentic-hackaton",
+      "number": 3,
+      "title": "Replace canned attacks with free-text, fix a mock-leak bug, and redes…",
+      "url": "https://github.com/nishantbkl3345-ship-it/Agentic-hackaton/pull/3",
+      "date": "2026-09-27T13:13:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "nishantbkl3345-ship-it/Agentic-hackaton",
+      "number": 1,
+      "title": "Rebuild SentinelLLM as a real multi-operator app with multi-provider …",
+      "url": "https://github.com/nishantbkl3345-ship-it/Agentic-hackaton/pull/1",
+      "date": "2026-09-27T10:34:52Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1399,
+      "title": "fix(instrumentation/logrus): trace hook state leaks loggers and can attach twice",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1399",
+      "date": "2026-10-04T07:53:12Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "tannaya7/Domino",
+      "number": 1,
+      "title": "Blast Radius: dependency graph & PR impact mapper",
+      "url": "https://github.com/tannaya7/Domino/pull/1",
+      "date": "2026-09-18T06:51:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1324,
+      "title": "fix(database/sql): link Tx Commit/Rollback spans to the transaction's trace",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1324",
+      "date": "2026-10-08T15:31:36Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1167,
+      "title": "fix(instrumentation/logrus): lazily init hook maps to survive go:linkname init-order",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1167",
+      "date": "2026-09-04T14:22:22Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1165,
+      "title": "fix(tool): exclude OS junk files from otelc bundle archive",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1165",
+      "date": "2026-08-19T14:22:33Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1157,
+      "title": "fix(database/sql): parse non-parenthesized MySQL Unix-socket DSNs",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1157",
+      "date": "2026-09-04T13:53:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "Project-HAMi/website",
+      "number": 780,
+      "title": "docs: fix article in vNPU Core guide",
+      "url": "https://github.com/Project-HAMi/website/pull/780",
+      "date": "2026-08-17T13:05:02Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1101,
+      "title": "fix(instrumentation/redis): redact AUTH and HELLO credentials from db.query.text",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1101",
+      "date": "2026-08-17T10:15:37Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "Nakshatra480/Krishi-Mitra",
+      "number": 7,
+      "title": "feat(ui): Enhanced Landing & Register UI with Circular Icons",
+      "url": "https://github.com/Nakshatra480/Krishi-Mitra/pull/7",
+      "date": "2026-08-14T07:35:43Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "Nakshatra480/Krishi-Mitra",
+      "number": 6,
+      "title": "UI enhancement landing register",
+      "url": "https://github.com/Nakshatra480/Krishi-Mitra/pull/6",
+      "date": "2026-08-13T21:18:18Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1050,
+      "title": "fix(instrumentation/net/http): http.ServeFile loses the sendfile fast path on instrumented servers",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1050",
+      "date": "2026-09-09T08:32:42Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "Project-HAMi/website",
+      "number": 754,
+      "title": "docs(core-concepts): clarify which cu/nvml symbols libvgpu.so intercepts",
+      "url": "https://github.com/Project-HAMi/website/pull/754",
+      "date": "2026-08-13T14:45:34Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1030,
+      "title": "docs: list aws-sdk-go-v2, linodego, and logging instrumentations in Supported Libraries",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1030",
+      "date": "2026-08-11T16:31:02Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/CareerOS-AI",
+      "number": 1,
+      "title": "Chore/production hardening",
+      "url": "https://github.com/ipsitapp8/CareerOS-AI/pull/1",
+      "date": "2026-08-10T09:50:29Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 847,
+      "title": "refactor(instrumentation/kafka): extract duplicate headerCarrier to s…",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/847",
+      "date": "2026-08-11T18:16:02Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 823,
+      "title": "fix(instrumentation): add missing span.RecordError() calls",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/823",
+      "date": "2026-08-05T08:33:03Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 47,
+      "title": "feat: migrate GenerateQuestions, SummarizeNotes, GenerateQuestionsFro…",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/47",
+      "date": "2026-05-15T07:00:42Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 77,
+      "title": "Fix Admin Analytics bugs and enhance logging for active users",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/77",
+      "date": "2026-05-15T04:21:01Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 46,
+      "title": "Enhance coding question support in recovery mode",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/46",
+      "date": "2026-05-15T04:13:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 45,
+      "title": "Enhance coding question support in recovery mode",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/45",
+      "date": "2026-05-15T03:41:37Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 44,
+      "title": "Enhance training with adaptive scoring, logging, and admin analytics",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/44",
+      "date": "2026-05-15T03:21:03Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 43,
+      "title": "Enhance training with adaptive scoring, logging, and admin analytics",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/43",
+      "date": "2026-05-15T02:55:38Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 72,
+      "title": "Fix and enhance Admin Analytics page",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/72",
+      "date": "2026-05-15T00:02:49Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 71,
+      "title": "Fix testcase input format mismatch in AI Build Test",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/71",
+      "date": "2026-05-14T23:05:26Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 70,
+      "title": "feat: persist chat messages to database permanently",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/70",
+      "date": "2026-05-14T12:39:27Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 69,
+      "title": "number fix",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/69",
+      "date": "2026-05-14T12:16:35Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 68,
+      "title": "chatbot",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/68",
+      "date": "2026-05-14T02:32:26Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 67,
+      "title": "fix: admin tests list UI - separate status badge and action buttons",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/67",
+      "date": "2026-05-13T23:01:30Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 66,
+      "title": "fix: AI test builder precise extraction - extract exact questions and…",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/66",
+      "date": "2026-05-13T22:40:10Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 65,
+      "title": "fix: add topic validation to AI test builder to prevent FK constraint…",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/65",
+      "date": "2026-05-13T22:15:12Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 64,
+      "title": "fix: remove duplicate DELETE /questions/:id route causing server panic",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/64",
+      "date": "2026-05-13T21:46:24Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 63,
+      "title": "fix",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/63",
+      "date": "2026-05-13T21:44:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 62,
+      "title": "csv_Admin",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/62",
+      "date": "2026-05-13T21:28:04Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 42,
+      "title": "Enhance anti-cheat system and improve adaptive training UI",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/42",
+      "date": "2026-05-14T08:16:35Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 41,
+      "title": "Enhance anti-cheat system and improve adaptive training UI",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/41",
+      "date": "2026-05-13T18:53:41Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 60,
+      "title": "Fix violation counting and add delete functionality in admin",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/60",
+      "date": "2026-05-13T18:50:53Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 59,
+      "title": "fix: rewrite anti-cheat system with proper violation warnings",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/59",
+      "date": "2026-05-13T09:26:29Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 40,
+      "title": "Fix missing strings import in training_adaptive.go",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/40",
+      "date": "2026-05-13T09:05:39Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 57,
+      "title": "again to local",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/57",
+      "date": "2026-05-13T09:03:58Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 39,
+      "title": "Fix missing strings import in training_adaptive.go",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/39",
+      "date": "2026-05-13T08:58:29Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 56,
+      "title": "Merge pull request #38 from ipsitapp8/main",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/56",
+      "date": "2026-05-13T08:57:04Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 38,
+      "title": "Merge pull request #55 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/38",
+      "date": "2026-05-13T08:37:20Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 37,
+      "title": "Enhance debugging with logging and fix chat and arena issues",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/37",
+      "date": "2026-05-13T08:32:57Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 36,
+      "title": "Enhance debugging with logging and fix chat and arena issues",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/36",
+      "date": "2026-05-13T08:03:09Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 53,
+      "title": "arena fix",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/53",
+      "date": "2026-05-13T07:59:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 52,
+      "title": "chat fix",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/52",
+      "date": "2026-05-13T07:39:02Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 51,
+      "title": "debug: add token and connection logging",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/51",
+      "date": "2026-05-13T07:17:40Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 50,
+      "title": "debug: add extensive logging and raw message viewer",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/50",
+      "date": "2026-05-13T07:04:47Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 35,
+      "title": "Merge pull request #48 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/35",
+      "date": "2026-05-13T06:29:56Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 34,
+      "title": "Enforce MySQL schema compatibility and fix Go module imports",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/34",
+      "date": "2026-05-13T06:16:47Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 46,
+      "title": "docs: add chat fix summary document",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/46",
+      "date": "2026-05-13T03:56:51Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 45,
+      "title": "debug: add logging and debug panel to chat page",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/45",
+      "date": "2026-05-13T03:49:05Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 44,
+      "title": "fix: chat WebSocket field name mismatch and API URL",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/44",
+      "date": "2026-05-13T03:47:38Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 43,
+      "title": "fix: chat WebSocket authentication and message broadcasting",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/43",
+      "date": "2026-05-13T03:22:32Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 42,
+      "title": "fix: AI service bugs - grounding logic, Gemini evaluation, topic vali…",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/42",
+      "date": "2026-05-13T03:13:20Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 41,
+      "title": "fix: fullscreen warning modal stuck issue - properly clear warning on…",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/41",
+      "date": "2026-05-13T03:11:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 40,
+      "title": "fix: pointer dereference errors and SQL datetime comparisons for MySQL",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/40",
+      "date": "2026-05-13T01:20:33Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 39,
+      "title": "fix: convert all optional datetime fields to pointers for MySQL compa…",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/39",
+      "date": "2026-05-13T01:06:25Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 38,
+      "title": "fixing admin test",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/38",
+      "date": "2026-05-13T01:02:55Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 33,
+      "title": "Merge pull request #37 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/33",
+      "date": "2026-05-13T04:28:05Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 32,
+      "title": "Resolve merge conflicts and rewrite affected model and handler files",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/32",
+      "date": "2026-05-12T23:28:05Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 31,
+      "title": "Enforce MySQL schema compatibility and fix Go module imports",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/31",
+      "date": "2026-05-12T23:14:47Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 35,
+      "title": "Fix topic creation logging and CORS for Amplify",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/35",
+      "date": "2026-05-12T11:35:04Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 33,
+      "title": "fix: remove merge conflict artifacts from db.go",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/33",
+      "date": "2026-05-12T07:36:42Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 30,
+      "title": "Support MYSQL_URL and DATABASE_URL env vars for deployment",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/30",
+      "date": "2026-05-12T07:37:12Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 29,
+      "title": "Support MYSQL_URL and DATABASE_URL env vars for deployment",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/29",
+      "date": "2026-05-12T07:24:06Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 31,
+      "title": "Merge pull request #28 from ipsitapp8/main",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/31",
+      "date": "2026-05-12T06:20:52Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 28,
+      "title": "Merge pull request #30 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/28",
+      "date": "2026-05-12T06:17:43Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 27,
+      "title": "Merge pull request #29 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/27",
+      "date": "2026-05-12T05:55:21Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 28,
+      "title": "Merge pull request #25 from ipsitapp8/main",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/28",
+      "date": "2026-05-12T05:50:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 26,
+      "title": "fix: remove unused wrongQuestions variable in wrong_questions.go to f…",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/26",
+      "date": "2026-05-12T05:50:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 25,
+      "title": "Merge pull request #27 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/25",
+      "date": "2026-05-12T05:36:54Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 24,
+      "title": "Fix Render build issues and enhance multi-database support",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/24",
+      "date": "2026-05-12T05:34:56Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 23,
+      "title": "Fix Render build issues and enhance multi-database support",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/23",
+      "date": "2026-05-12T05:24:53Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 22,
+      "title": "Implement real-time adaptive learning system and fix build issues",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/22",
+      "date": "2026-05-12T03:04:34Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 21,
+      "title": "Implement real-time adaptive learning system and fix build issues",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/21",
+      "date": "2026-05-12T03:01:19Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 20,
+      "title": "feat: enhance training mode with advanced coding editor features (aut…",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/20",
+      "date": "2026-05-11T19:45:51Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 19,
+      "title": "feat: implement real-time adaptive learning system with AI similar qu…",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/19",
+      "date": "2026-05-11T19:35:20Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 18,
+      "title": "Add persistent test storage, wrong-question tracking, and new APIs",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/18",
+      "date": "2026-05-11T04:08:09Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 17,
+      "title": "Add persistent test storage, wrong-question tracking, and new APIs",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/17",
+      "date": "2026-05-10T19:01:26Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 16,
+      "title": "Improve leaderboard queries and logging for submissions",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/16",
+      "date": "2026-05-10T18:19:27Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 15,
+      "title": "Improve leaderboard queries and logging for submissions",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/15",
+      "date": "2026-05-10T17:38:06Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 16,
+      "title": "fix: fullscreen anti-cheat + language execution critical fixes",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/16",
+      "date": "2026-05-10T17:03:55Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 14,
+      "title": "Merge pull request #15 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/14",
+      "date": "2026-05-10T17:04:18Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 15,
+      "title": "Fix arena test mode bugs and resolve merge conflicts",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/15",
+      "date": "2026-05-10T16:09:43Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 13,
+      "title": "Fix merge conflict remnants in test-arena.tsx",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/13",
+      "date": "2026-05-10T09:44:54Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 12,
+      "title": "Fix merge conflict remnants in test-arena.tsx",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/12",
+      "date": "2026-05-10T08:29:43Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 13,
+      "title": "Merge pull request #11 from ipsitapp8/main",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/13",
+      "date": "2026-05-10T08:26:14Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 11,
+      "title": "Merge pull request #12 from singhphool852-max/main",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/11",
+      "date": "2026-05-10T08:11:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 10,
+      "title": "fix: remove merge conflict remnants from main.go import block",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/10",
+      "date": "2026-05-10T08:08:24Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 8,
+      "title": "Fix duplicate route registration and update AWS deployment settings",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/8",
+      "date": "2026-05-08T21:04:44Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 10,
+      "title": "Merge pull request #7 from ipsitapp8/main",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/10",
+      "date": "2026-05-08T21:03:33Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 7,
+      "title": "Fix duplicate route registration and update AWS deployment settings",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/7",
+      "date": "2026-05-08T20:55:04Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 9,
+      "title": "Merge pull request #6 from ipsitapp8/main",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/9",
+      "date": "2026-05-08T20:53:41Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 6,
+      "title": "Fix duplicate route registration and update AWS deployment settings",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/6",
+      "date": "2026-05-08T20:31:44Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 8,
+      "title": "Deploy to AWS Amplify and update CORS configuration",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/8",
+      "date": "2026-05-08T20:29:01Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 5,
+      "title": "Fix missing strings import and update AWS Amplify deployment",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/5",
+      "date": "2026-05-08T20:25:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 4,
+      "title": "Fix missing strings import and update AWS Amplify deployment",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/4",
+      "date": "2026-05-08T16:08:54Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 7,
+      "title": "Deploy to AWS Amplify and update CORS configuration",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/7",
+      "date": "2026-05-08T16:06:28Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 3,
+      "title": "Update CORS configuration for AWS Amplify and restore health checks",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/3",
+      "date": "2026-05-08T15:57:06Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "singhphool852-max/SkillSprintOJT",
+      "number": 2,
+      "title": "deploy in aws amplify",
+      "url": "https://github.com/singhphool852-max/SkillSprintOJT/pull/2",
+      "date": "2026-05-08T14:58:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 5,
+      "title": "arena complete setup",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/5",
+      "date": "2026-04-24T03:57:01Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 4,
+      "title": "Git config",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/4",
+      "date": "2026-04-22T19:30:36Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 3,
+      "title": "feat: enhance training UI with notes upload and session setup logic",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/3",
+      "date": "2026-04-22T19:30:11Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 2,
+      "title": "style: refine dashboard, arena, and results pages with improved aesth…",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/2",
+      "date": "2026-04-22T19:29:43Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/SkillSprintOJT",
+      "number": 1,
+      "title": "feat: implement robust AI generation with batching and rate-limit han…",
+      "url": "https://github.com/ipsitapp8/SkillSprintOJT/pull/1",
+      "date": "2026-04-22T19:28:58Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "goharbor/harbor",
+      "number": 23107,
+      "title": "fix: add nil guard in auditext manager Create function",
+      "url": "https://github.com/goharbor/harbor/pull/23107",
+      "date": "2026-04-21T09:05:52Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "jsjgdh/xyz",
+      "number": 1,
+      "title": "New Commit",
+      "url": "https://github.com/jsjgdh/xyz/pull/1",
+      "date": "2025-11-14T20:57:52Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "CurvineIO/curvine",
+      "number": 2872,
+      "title": "fix(cli): reject octal modes above 7777 in cv fs chmod",
+      "url": "https://github.com/CurvineIO/curvine/pull/2872",
+      "date": "2026-12-09T19:49:04Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "CurvineIO/curvine",
+      "number": 2871,
+      "title": "ci: run journal_test in PR CI (#2870)",
+      "url": "https://github.com/CurvineIO/curvine/pull/2871",
+      "date": "2026-12-09T19:43:50Z",
+      "draft": true
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "seebom-labs/BOMHort",
+      "number": 709,
+      "title": "fix(config): honour an empty SBOM_IGNORE_PREFIX and pass it through Compose",
+      "url": "https://github.com/seebom-labs/BOMHort/pull/709",
+      "date": "2026-12-07T07:19:17Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "koordinator-sh/koordinator",
+      "number": 3281,
+      "title": "descheduler: patch skipped ScaleDownBinPack pods on nodes without eligible pods",
+      "url": "https://github.com/koordinator-sh/koordinator/pull/3281",
+      "date": "2026-12-06T09:42:35Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "CurvineIO/curvine",
+      "number": 2818,
+      "title": "fix(test): let journal_test mutate through the serving gate (#2817)",
+      "url": "https://github.com/CurvineIO/curvine/pull/2818",
+      "date": "2026-12-06T09:24:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "CurvineIO/curvine",
+      "number": 2811,
+      "title": "fix(master): keep the edge a directory inode names when restoring duplicate parent edges (#1717)",
+      "url": "https://github.com/CurvineIO/curvine/pull/2811",
+      "date": "2026-12-05T18:38:18Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "open-telemetry/opentelemetry-go-compile-contrib",
+      "number": 158,
+      "title": "fix(instrumentation/database/sql): Rollback after a successful Commit exports an error span",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib/pull/158",
+      "date": "2026-12-03T05:16:33Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "kubernetes-sigs/headlamp",
+      "number": 5204,
+      "title": "fix: resolve Rules of Hooks violation in ConfigMap Details",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/5204",
+      "date": "2026-04-23T10:28:31Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "kubernetes-sigs/headlamp",
+      "number": 4908,
+      "title": "Use monospace font for xterm terminal and logs",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/4908",
+      "date": "2026-03-18T04:55:31Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "ipsitapp8/ai-data-analyst",
+      "number": 29,
+      "title": "Restyle the app as a plain product UI (flat, neutral, one accent)",
+      "url": "https://github.com/ipsitapp8/ai-data-analyst/pull/29",
+      "date": "2026-11-18T09:45:49Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1774,
+      "title": "fix(tool/rule): reject add_file paths that escape the rule directory",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1774",
+      "date": "2026-12-03T19:35:00Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "CurvineIO/curvine",
+      "number": 1777,
+      "title": "fix(fuse): create and restore hot-restart state files privately (#1398)",
+      "url": "https://github.com/CurvineIO/curvine/pull/1777",
+      "date": "2026-11-28T03:44:41Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "CurvineIO/curvine",
+      "number": 1776,
+      "title": "docs(config): document master log rotation options (#925)",
+      "url": "https://github.com/CurvineIO/curvine/pull/1776",
+      "date": "2026-10-18T13:18:15Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1500,
+      "title": "fix(instrumentation/database/sql): read the first host and the query host from PostgreSQL DSNs",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1500",
+      "date": "2026-11-23T11:55:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1409,
+      "title": "fix(instrumentation/openai): guard StreamingReader against a concurrent Close/Read race",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1409",
+      "date": "2026-11-24T09:45:56Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Project-HAMi/website",
+      "number": 890,
+      "title": "docs(protocol): remove stale Reported_ handshake claim",
+      "url": "https://github.com/Project-HAMi/website/pull/890",
+      "date": "2026-09-24T19:27:16Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1335,
+      "title": "fix(ast): stripGenericTypes fatals on qualified pointer receivers",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1335",
+      "date": "2026-09-10T09:18:17Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1323,
+      "title": "fix(net/http): stop client instrumentation panicking on nil req, Header, or URL",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1323",
+      "date": "2026-09-10T13:57:47Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Project-HAMi/HAMi",
+      "number": 2722,
+      "title": "fix(scheduler): don't let node-lock-timeout flag default clobber HAMI_NODELOCK_EXPIRE",
+      "url": "https://github.com/Project-HAMi/HAMi/pull/2722",
+      "date": "2026-08-19T06:46:32Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "theupdateframework/theupdateframework.io",
+      "number": 187,
+      "title": "docs: add missing v1.0.34, v1.0.35, and v1.0.36 to spec version list",
+      "url": "https://github.com/theupdateframework/theupdateframework.io/pull/187",
+      "date": "2026-08-18T13:36:00Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Project-HAMi/website",
+      "number": 785,
+      "title": "docs(sidebar): add missing contributor guide entries",
+      "url": "https://github.com/Project-HAMi/website/pull/785",
+      "date": "2026-09-02T15:02:25Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Project-HAMi/website",
+      "number": 779,
+      "title": "docs: add GPU node registration troubleshooting guide",
+      "url": "https://github.com/Project-HAMi/website/pull/779",
+      "date": "2026-09-02T14:47:00Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Nakshatra480/Krishi-Mitra",
+      "number": 4,
+      "title": "Changes in UI and setting dark and light mode",
+      "url": "https://github.com/Nakshatra480/Krishi-Mitra/pull/4",
+      "date": "2026-08-13T19:21:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Project-HAMi/website",
+      "number": 767,
+      "title": "docs(troubleshooting): add scheduler filter reason code reference",
+      "url": "https://github.com/Project-HAMi/website/pull/767",
+      "date": "2026-09-02T14:47:02Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1058,
+      "title": "fix(tool/internal/instrument): main does not compile, undefined: idx in collectArguments",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1058",
+      "date": "2026-08-11T19:23:55Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "theupdateframework/theupdateframework.io",
+      "number": 169,
+      "title": "docs: add missing v1.0.34 and v1.0.35 to spec version list",
+      "url": "https://github.com/theupdateframework/theupdateframework.io/pull/169",
+      "date": "2026-08-17T23:20:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1023,
+      "title": "feat(instrumentation/http): enable metrics collection for HTTP client…",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/1023",
+      "date": "2026-09-03T16:11:59Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Project-HAMi/website",
+      "number": 741,
+      "title": "docs(troubleshooting): add soft memory enforcement mechanics & libvgp…",
+      "url": "https://github.com/Project-HAMi/website/pull/741",
+      "date": "2026-09-02T14:47:05Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "theupdateframework/theupdateframework.io",
+      "number": 163,
+      "title": "docs: Simplify README for CNCF project conventions",
+      "url": "https://github.com/theupdateframework/theupdateframework.io/pull/163",
+      "date": "2026-08-17T23:20:10Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "Project-HAMi/HAMi",
+      "number": 2398,
+      "title": "feat(monitor): add node label to host GPU metrics",
+      "url": "https://github.com/Project-HAMi/HAMi/pull/2398",
+      "date": "2026-08-10T10:37:05Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "openyurtio/openyurt",
+      "number": 2674,
+      "title": "fix(yurthub): eliminate data race on addrConns map in connrotation di…",
+      "url": "https://github.com/openyurtio/openyurt/pull/2674",
+      "date": "2026-09-16T08:37:22Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-js",
+      "number": 6820,
+      "title": "feat(api): add setClock and getTick methods to ContextAPI (#6816)",
+      "url": "https://github.com/open-telemetry/opentelemetry-js/pull/6820",
+      "date": "2026-07-02T08:21:59Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "kubernetes-sigs/headlamp",
+      "number": 5324,
+      "title": "fix(k8s): resolve react-hooks/rules-of-hooks in KubeObject",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/5324",
+      "date": "2026-08-12T04:31:38Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "kubernetes-sigs/headlamp",
+      "number": 5233,
+      "title": "frontend: fix RollbackButton hook ordering",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/5233",
+      "date": "2026-06-09T00:51:07Z",
+      "draft": true
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "kubernetes-sigs/headlamp",
+      "number": 5199,
+      "title": "frontend: fix Rules of Hooks violation in AuthVisible",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/5199",
+      "date": "2026-06-09T00:52:08Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "kubernetes-sigs/headlamp",
+      "number": 5197,
+      "title": "frontend: fix conditional useTranslation hook in VolumeDetails",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/5197",
+      "date": "2026-04-23T09:51:34Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "goharbor/harbor",
+      "number": 23164,
+      "title": "fix(log): remove sudo dependency from harbor-log startup",
+      "url": "https://github.com/goharbor/harbor/pull/23164",
+      "date": "2026-09-27T09:11:56Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "goharbor/harbor",
+      "number": 23159,
+      "title": "fix(ui): use Angular property binding for disabled attribute in proxy…",
+      "url": "https://github.com/goharbor/harbor/pull/23159",
+      "date": "2026-09-22T09:14:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "goharbor/harbor",
+      "number": 23155,
+      "title": "Fix tag overlap in artifact list by enabling natural wrapping #23110",
+      "url": "https://github.com/goharbor/harbor/pull/23155",
+      "date": "2026-10-26T09:19:38Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "goharbor/harbor",
+      "number": 23148,
+      "title": "fix(ui): prevent tag overlap in artifact list (#23110)",
+      "url": "https://github.com/goharbor/harbor/pull/23148",
+      "date": "2026-10-23T09:12:28Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "goharbor/harbor",
+      "number": 23105,
+      "title": "fix(auth): add timeout to prevent proxy auth requests from hanging",
+      "url": "https://github.com/goharbor/harbor/pull/23105",
+      "date": "2026-04-22T05:05:50Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "goharbor/harbor",
+      "number": 23072,
+      "title": "Improve Proxy Cache UI layout and summary view",
+      "url": "https://github.com/goharbor/harbor/pull/23072",
+      "date": "2026-05-05T21:03:13Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "krkn-chaos/website",
+      "number": 196,
+      "title": "Fix broken documentation links",
+      "url": "https://github.com/krkn-chaos/website/pull/196",
+      "date": "2026-02-11T15:52:15Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "open",
+      "repo": "gemaraproj/gemara",
+      "number": 721,
+      "title": "Windows: documented checks fail on fresh checkout due to CRLF line endings",
+      "url": "https://github.com/gemaraproj/gemara/issues/721",
+      "date": "2026-12-10T18:43:01Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "open",
+      "repo": "CurvineIO/curvine",
+      "number": 2870,
+      "title": "ci: run curvine-server journal_test in PR CI",
+      "url": "https://github.com/CurvineIO/curvine/issues/2870",
+      "date": "2026-12-09T19:20:47Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "gemaraproj/gemara",
+      "number": 702,
+      "title": "Dependabot gomod and bundler entries point at paths that no longer exist",
+      "url": "https://github.com/gemaraproj/gemara/issues/702",
+      "date": "2026-12-10T14:01:24Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "CurvineIO/curvine",
+      "number": 2845,
+      "title": "[BUG]: renaming one hard-link name onto another name of the same inode leaves nlink inflated and leaks the inode and its blocks",
+      "url": "https://github.com/CurvineIO/curvine/issues/2845",
+      "date": "2026-12-10T08:49:46Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "CurvineIO/curvine",
+      "number": 2821,
+      "title": "[BUG]: main does not compile: from_sorted builds a BTreeMap but InodeChildren::Map now holds a BTreeSet",
+      "url": "https://github.com/CurvineIO/curvine/issues/2821",
+      "date": "2026-12-07T03:51:58Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "open",
+      "repo": "koordinator-sh/koordinator",
+      "number": 3280,
+      "title": "[BUG] descheduler: ScaleDownBinPack leaves skipped target pods unpatched on nodes without eligible pods",
+      "url": "https://github.com/koordinator-sh/koordinator/issues/3280",
+      "date": "2026-12-06T09:42:17Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "open",
+      "repo": "CurvineIO/curvine",
+      "number": 2817,
+      "title": "[BUG]: five journal_test tests fail on main: they mutate before the master is serving",
+      "url": "https://github.com/CurvineIO/curvine/issues/2817",
+      "date": "2026-12-06T09:24:00Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "CurvineIO/curvine",
+      "number": 2812,
+      "title": "[BUG]: master accepts block_size and replicas that its metadata types cannot hold",
+      "url": "https://github.com/CurvineIO/curvine/issues/2812",
+      "date": "2026-12-06T12:22:55Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "project-stacker/stacker",
+      "number": 816,
+      "title": "Bug: doc/hacking.md has incorrect examples (invalid layer type, wrong test file, wrong make TEST usage)",
+      "url": "https://github.com/project-stacker/stacker/issues/816",
+      "date": "2026-11-24T04:29:29Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "CurvineIO/curvine",
+      "number": 1758,
+      "title": "[BUG]: Resent final batch of a full block report opens a stale session on the master",
+      "url": "https://github.com/CurvineIO/curvine/issues/1758",
+      "date": "2026-11-18T10:59:44Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "Project-HAMi/HAMi",
+      "number": 2692,
+      "title": "scheduler.nodeLockExpire / HAMI_NODELOCK_EXPIRE has no effect: overwritten by --node-lock-timeout flag default",
+      "url": "https://github.com/Project-HAMi/HAMi/issues/2692",
+      "date": "2026-08-21T08:43:01Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
+      "number": 1064,
+      "title": "bug(instrumentation/database/sql): Tx.Commit and Tx.Rollback spans start a new trace instead of joining the caller's",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1064",
+      "date": "2026-10-13T12:37:14Z",
+      "draft": false
+    },
+    {
+      "type": "issue",
+      "status": "closed",
+      "repo": "microsoft/vscode",
+      "number": 301022,
+      "title": "typescript and javascript features crashed.",
+      "url": "https://github.com/microsoft/vscode/issues/301022",
+      "date": "2026-03-12T05:41:44Z",
+      "draft": false
+    }
+  ]
+}

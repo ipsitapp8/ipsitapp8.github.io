@@ -1,0 +1,60 @@
+{
+  "user": "ipsitapp8",
+  "title": "Ipsita Priyadarsini Panda",
+  "tagline": "Open-source contributions, and what I learned from each project.",
+  "github": "https://github.com/ipsitapp8",
+  "intro": "A developer who loves building useful systems, contributing to open source, and learning in public.",
+  "_projects": "Own (non-fork) repositories are ranked in data/projects.json by commits, size, a live demo, stars, a real README and recent activity. The top 'count' are shown as Selected Work. Put repo names in 'pin' to force a choice and its order, and in 'hide' to exclude one. 'overrides' replaces a title or description when the README gives a poor one.",
+  "projects": {
+    "count": 6,
+    "pin": [],
+    "hide": [],
+    "overrides": {
+      "kahosuno": { "description": "Live phone-call translation between Kannada and Hindi, with a scam shield for OTP, KYC and 'digital arrest' fraud." },
+      "vaaanigaurd": { "description": "A hackathon prototype for risk-adaptive verification of high-risk financial voice interactions, built on synthetic data." }
+    }
+  },
+  "_note": "'featured' orgs get their own page and appear first, in this order. Any other owner that is not listed under 'personalOwners' is treated as an open-source org too. 'personalOwners' are your own account plus team/hackathon repos; they appear in a short 'Personal and team projects' list instead of getting org pages.",
+  "featured": [
+    "gemaraproj",
+    "open-telemetry",
+    "CurvineIO",
+    "Project-HAMi",
+    "goharbor",
+    "project-stacker"
+  ],
+  "personalOwners": [
+    "ipsitapp8",
+    "singhphool852-max",
+    "nishantbkl3345-ship-it",
+    "Nakshatra480",
+    "tannaya7",
+    "jsjgdh"
+  ],
+  "orgs": {
+    "gemaraproj": {
+      "name": "Gemara (OpenSSF)",
+      "blurb": "A machine-readable GRC engineering model and CUE schemas."
+    },
+    "open-telemetry": {
+      "name": "OpenTelemetry",
+      "blurb": "Go compile-time instrumentation and its contrib repository."
+    },
+    "CurvineIO": {
+      "name": "Curvine",
+      "blurb": "An AI-native, cloud-native file system in Rust (CNCF Sandbox)."
+    },
+    "Project-HAMi": {
+      "name": "HAMi",
+      "blurb": "GPU virtualization and heterogeneous AI compute orchestration for Kubernetes. I contributed to the website."
+    },
+    "goharbor": {
+      "name": "Harbor",
+      "blurb": "A CNCF graduated open-source container registry."
+    },
+    "project-stacker": {
+      "name": "Stacker",
+      "blurb": "A vendor-neutral, OCI-native container image builder."
+    }
+  }
+}

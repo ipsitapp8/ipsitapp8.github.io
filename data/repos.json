@@ -1,0 +1,469 @@
+{
+  "gemaraproj/gemara": {
+    "url": "https://github.com/gemaraproj/gemara",
+    "description": "Minimizing rework for governance activities.",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 72
+      },
+      {
+        "name": "CUE",
+        "share": 26
+      },
+      {
+        "name": "Makefile",
+        "share": 2
+      }
+    ],
+    "topics": []
+  },
+  "open-telemetry/opentelemetry-go-compile-contrib": {
+    "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib",
+    "description": "OpenTelemetry Go Compile Contrib",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 98
+      },
+      {
+        "name": "Makefile",
+        "share": 2
+      },
+      {
+        "name": "Jinja",
+        "share": 0
+      },
+      {
+        "name": "Shell",
+        "share": 0
+      }
+    ],
+    "topics": []
+  },
+  "CurvineIO/curvine": {
+    "url": "https://github.com/CurvineIO/curvine",
+    "description": "AI-native, cloud-native file system in Rust. Full POSIX on object storage with a multi-tier distributed cache, for AI training, inference, and agents. CNCF Sandbox project.",
+    "language": "Rust",
+    "languages": [
+      {
+        "name": "Rust",
+        "share": 85
+      },
+      {
+        "name": "Python",
+        "share": 5
+      },
+      {
+        "name": "Shell",
+        "share": 3
+      },
+      {
+        "name": "Go",
+        "share": 3
+      }
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "ai-infra",
+      "ai-native",
+      "cloud-native",
+      "distributed-cache",
+      "filesystem",
+      "fuse",
+      "kubernetes",
+      "lance",
+      "lancedb",
+      "llm",
+      "model-training",
+      "posix",
+      "rust",
+      "s3",
+      "sandbox-environment",
+      "vllm-plugins"
+    ]
+  },
+  "open-telemetry/opentelemetry-go-compile-instrumentation": {
+    "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation",
+    "description": "OpenTelemetry Go Compile Instrumentation",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 99
+      },
+      {
+        "name": "Makefile",
+        "share": 1
+      },
+      {
+        "name": "Go Template",
+        "share": 0
+      }
+    ],
+    "topics": []
+  },
+  "project-stacker/stacker": {
+    "url": "https://github.com/project-stacker/stacker",
+    "description": "A vendor-neutral OCI-native container image (tgz, squashfs, erofs) builder (purely based on OCI Image Specification)",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 58
+      },
+      {
+        "name": "Shell",
+        "share": 37
+      },
+      {
+        "name": "Makefile",
+        "share": 2
+      },
+      {
+        "name": "C",
+        "share": 1
+      }
+    ],
+    "topics": []
+  },
+  "Project-HAMi/website": {
+    "url": "https://github.com/Project-HAMi/website",
+    "description": "HAMi website, join the community https://discord.gg/Amhy7XmbNq",
+    "language": "JavaScript",
+    "languages": [
+      {
+        "name": "JavaScript",
+        "share": 72
+      },
+      {
+        "name": "CSS",
+        "share": 23
+      },
+      {
+        "name": "TypeScript",
+        "share": 3
+      },
+      {
+        "name": "Shell",
+        "share": 1
+      }
+    ],
+    "topics": []
+  },
+  "goharbor/harbor": {
+    "url": "https://github.com/goharbor/harbor",
+    "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 54
+      },
+      {
+        "name": "TypeScript",
+        "share": 21
+      },
+      {
+        "name": "HTML",
+        "share": 8
+      },
+      {
+        "name": "Python",
+        "share": 5
+      }
+    ],
+    "topics": [
+      "cloud-native",
+      "cncf",
+      "cncf-project",
+      "container",
+      "container-management",
+      "container-registry",
+      "containers",
+      "docker",
+      "hacktoberfest",
+      "helm",
+      "kubernetes",
+      "registry"
+    ]
+  },
+  "seebom-labs/BOMHort": {
+    "url": "https://github.com/seebom-labs/BOMHort",
+    "description": "About standalone, Kubernetes-native Software Bill of Materials (SBOM) visualization and governance platform",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 74
+      },
+      {
+        "name": "TypeScript",
+        "share": 20
+      },
+      {
+        "name": "Python",
+        "share": 4
+      },
+      {
+        "name": "Makefile",
+        "share": 1
+      }
+    ],
+    "topics": [
+      "sbom",
+      "sbom-quality",
+      "security",
+      "suite",
+      "supply-chain",
+      "supply-chain-security"
+    ]
+  },
+  "koordinator-sh/koordinator": {
+    "url": "https://github.com/koordinator-sh/koordinator",
+    "description": "A QoS-based scheduling system brings optimal layout and status to workloads such as microservices, web services, big data jobs, AI jobs, etc.",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 100
+      },
+      {
+        "name": "Shell",
+        "share": 0
+      },
+      {
+        "name": "Makefile",
+        "share": 0
+      },
+      {
+        "name": "Dockerfile",
+        "share": 0
+      }
+    ],
+    "topics": [
+      "cloud-native",
+      "colocation",
+      "cost-optimization",
+      "kubernetes",
+      "scheduling",
+      "workload-consolidation"
+    ]
+  },
+  "kubernetes-sigs/headlamp": {
+    "url": "https://github.com/kubernetes-sigs/headlamp",
+    "description": "A Kubernetes web UI that is fully-featured, user-friendly and extensible",
+    "language": "TypeScript",
+    "languages": [
+      {
+        "name": "TypeScript",
+        "share": 73
+      },
+      {
+        "name": "Go",
+        "share": 23
+      },
+      {
+        "name": "JavaScript",
+        "share": 3
+      },
+      {
+        "name": "Shell",
+        "share": 1
+      }
+    ],
+    "topics": [
+      "cloud-native",
+      "dashboard",
+      "debugging",
+      "devops",
+      "headlamp",
+      "k8s",
+      "kinvolk",
+      "kubernetes",
+      "kubernetes-dashboard",
+      "kubernetes-debugging",
+      "kubernetes-monitoring",
+      "kubernetes-ui",
+      "orchestration",
+      "plugins"
+    ]
+  },
+  "Project-HAMi/HAMi": {
+    "url": "https://github.com/Project-HAMi/HAMi",
+    "description": "Heterogeneous GPU Sharing on Kubernetes",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 96
+      },
+      {
+        "name": "Shell",
+        "share": 3
+      },
+      {
+        "name": "Go Template",
+        "share": 0
+      },
+      {
+        "name": "Python",
+        "share": 0
+      }
+    ],
+    "topics": [
+      "ascend",
+      "cambricon",
+      "cncf",
+      "device-plugin",
+      "gpu-acceleration",
+      "gpu-management",
+      "gpu-shareable",
+      "gpu-virtualization",
+      "hygon",
+      "iluvatar",
+      "kubernetes",
+      "kubernetes-gpu-cluster",
+      "metax",
+      "mthreads",
+      "nvidia",
+      "vgpu",
+      "vgpu-hypervisor"
+    ]
+  },
+  "theupdateframework/theupdateframework.io": {
+    "url": "https://github.com/theupdateframework/theupdateframework.io",
+    "description": "Website assets for TUF",
+    "language": "HTML",
+    "languages": [
+      {
+        "name": "HTML",
+        "share": 53
+      },
+      {
+        "name": "SCSS",
+        "share": 47
+      }
+    ],
+    "topics": []
+  },
+  "openyurtio/openyurt": {
+    "url": "https://github.com/openyurtio/openyurt",
+    "description": "OpenYurt - Extending your native Kubernetes to edge(project under CNCF)",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 96
+      },
+      {
+        "name": "Shell",
+        "share": 3
+      },
+      {
+        "name": "Makefile",
+        "share": 0
+      },
+      {
+        "name": "Go Template",
+        "share": 0
+      }
+    ],
+    "topics": [
+      "cloud-native",
+      "edge-computing",
+      "golang",
+      "k8s",
+      "kubernetes"
+    ]
+  },
+  "open-telemetry/opentelemetry-js": {
+    "url": "https://github.com/open-telemetry/opentelemetry-js",
+    "description": "OpenTelemetry JavaScript Client",
+    "language": "TypeScript",
+    "languages": [
+      {
+        "name": "TypeScript",
+        "share": 95
+      },
+      {
+        "name": "JavaScript",
+        "share": 5
+      },
+      {
+        "name": "Jinja",
+        "share": 0
+      },
+      {
+        "name": "Shell",
+        "share": 0
+      }
+    ],
+    "topics": [
+      "api",
+      "distributed-tracing",
+      "metrics",
+      "monitoring",
+      "telemetry"
+    ]
+  },
+  "krkn-chaos/website": {
+    "url": "https://github.com/krkn-chaos/website",
+    "description": "Placeholder for code related to krkn-chaos.dev",
+    "language": "JavaScript",
+    "languages": [
+      {
+        "name": "JavaScript",
+        "share": 48
+      },
+      {
+        "name": "HTML",
+        "share": 27
+      },
+      {
+        "name": "SCSS",
+        "share": 21
+      },
+      {
+        "name": "CSS",
+        "share": 3
+      }
+    ],
+    "topics": [
+      "hugo"
+    ]
+  },
+  "microsoft/vscode": {
+    "url": "https://github.com/microsoft/vscode",
+    "description": "Visual Studio Code",
+    "language": "TypeScript",
+    "languages": [
+      {
+        "name": "TypeScript",
+        "share": 97
+      },
+      {
+        "name": "CSS",
+        "share": 1
+      },
+      {
+        "name": "Rust",
+        "share": 1
+      },
+      {
+        "name": "JavaScript",
+        "share": 0
+      }
+    ],
+    "topics": [
+      "editor",
+      "electron",
+      "microsoft",
+      "typescript",
+      "visual-studio-code"
+    ]
+  }
+}
