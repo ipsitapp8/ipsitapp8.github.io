@@ -1,12 +1,9 @@
 ---
 title: Gemara, Explained with an Ice Cream Shop
 category: Explainer
-eyebrow: An interactive Gemara guide
-cta: Explore the 7 Layers|#layers
 description: What Gemara actually is, in words a five-year-old could follow, for contributors who are new to it. Every example file is real and passes the Gemara schema.
 date: 2026-12-13
 status: draft
-chips: Written by a newcomer, not a maintainer|All 6 example files pass cue vet
 project: gemaraproj
 ---
 ## The one-sentence version
@@ -31,18 +28,18 @@ Gemara has seven layers. Tap a layer to see what it means in the shop, what its 
 
 <div class="layers" id="layers">
 <div class="layer-tabs" role="tablist" aria-label="Gemara layers">
-<button role="tab" data-kind="def" data-layer="1" aria-selected="true">1</button>
-<button role="tab" data-kind="def" data-layer="2">2</button>
-<button role="tab" data-kind="def" data-layer="3">3</button>
-<button role="tab" data-kind="real" data-layer="4">4</button>
-<button role="tab" data-kind="meas" data-layer="5">5</button>
-<button role="tab" data-kind="meas" data-layer="6">6</button>
-<button role="tab" data-kind="meas" data-layer="7">7</button>
+<button role="tab" data-layer="1" aria-selected="true">1</button>
+<button role="tab" data-layer="2">2</button>
+<button role="tab" data-layer="3">3</button>
+<button role="tab" data-layer="4">4</button>
+<button role="tab" data-layer="5">5</button>
+<button role="tab" data-layer="6">6</button>
+<button role="tab" data-layer="7">7</button>
 </div>
 <section class="layer-panel" data-layer="1">
 <p class="kid">"Here is some good advice about keeping ice cream safe."</p>
 <h3>Layer 1: Vectors and Guidance</h3>
-<p><span class="gtag def">Definition layer</span> <code>GuidanceCatalog</code>, <code>VectorCatalog</code>, <code>PrincipleCatalog</code></p>
+<p><span class="gtag">Definition layer</span> <code>GuidanceCatalog</code>, <code>VectorCatalog</code>, <code>PrincipleCatalog</code></p>
 <p>Before the shop writes rules, it reads advice: "keep things cold". Advice is not a rule yet. It says what a good outcome looks like, not exactly how to get there.</p>
 <pre><code>guidelines:
   - id: GUIDE-COLD-01
@@ -79,13 +76,13 @@ Gemara has seven layers. Tap a layer to see what it means in the shop, what its 
 <section class="layer-panel" data-layer="4">
 <p class="kid">"This is what we actually do: scoop and serve ice cream."</p>
 <h3>Layer 4: Sensitive activities</h3>
-<p><span class="gtag real">Real life</span> This layer is not a file.</p>
+<p><span class="gtag">Real life</span> This layer is not a file.</p>
 <p>It is the real thing the shop does: making and serving ice cream. The rules in layers 1 to 3 are about it, and the checks in layers 5 to 7 look at it. So Gemara does not write it down. It just points at it.</p>
 </section>
 <section class="layer-panel" data-layer="5">
 <p class="kid">"The thermometer looked. The freezer was too warm."</p>
 <h3>Layer 5: Intent and Behavioral Evaluation</h3>
-<p><span class="gtag meas">Measurement layer</span> <code>EvaluationLog</code></p>
+<p><span class="gtag">Measurement layer</span> <code>EvaluationLog</code></p>
 <p>Someone (here a robot thermometer) checks the shop against the policy and writes down what it found, with a time stamp. It does not fix anything. It only looks and reports.</p>
 <pre><code>result: Failed
 evaluations:
@@ -100,7 +97,7 @@ evaluations:
 <section class="layer-panel" data-layer="6">
 <p class="kid">"Uh oh. Sound the alarm and move the ice cream!"</p>
 <h3>Layer 6: Preventive and Remediative Enforcement</h3>
-<p><span class="gtag meas">Measurement layer</span> <code>EnforcementLog</code></p>
+<p><span class="gtag">Measurement layer</span> <code>EnforcementLog</code></p>
 <p>When a check fails, the shop acts. It might stop something bad before it happens (prevent) or fix it afterwards (remediate). This log records what the shop did, and which failed check made it do it.</p>
 <pre><code>actions:
   - disposition: Enforced
@@ -113,7 +110,7 @@ evaluations:
 <section class="layer-panel" data-layer="7">
 <p class="kid">"The inspector visits and reads all the notes."</p>
 <h3>Layer 7: Audit and Continuous Monitoring</h3>
-<p><span class="gtag meas">Measurement layer</span> <code>AuditLog</code></p>
+<p><span class="gtag">Measurement layer</span> <code>AuditLog</code></p>
 <p>The health inspector reads the policy, the check and the fix, then writes a verdict. Because every earlier step is a file with ids, the inspector can follow the trail instead of asking for screenshots.</p>
 <pre><code>summary: The freezer failed once, but the shop reacted
   fast and fixed it.
