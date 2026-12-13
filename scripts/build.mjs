@@ -327,19 +327,13 @@ ${others.length ? `<h2 class="reveal">Open and closed pull requests, and issues<
 // ---- article pages ----
 for (const a of articles) {
   const draft = a.meta.status !== "published";
-  const heroSvg = existsSync(`content/articles/${a.slug}.hero.svg`) ? readFileSync(`content/articles/${a.slug}.hero.svg`, "utf8") : "";
   const project = a.meta.project && projectOwners.has(a.meta.project) ? a.meta.project : "";
   const html = `
 <p class="crumb reveal"><a href="../../index.html#writing">&larr; All writing</a></p>
-${heroSvg ? `<div class="art-hero reveal"><div class="art-hero-text">
-${a.meta.eyebrow ? `<p class="eyebrow">${esc(a.meta.eyebrow)}</p>` : ""}
-<h1 class="article-title">${esc(a.meta.title)}</h1>
-${a.meta.description ? `<p class="lede">${esc(a.meta.description)}</p>` : ""}
-${a.meta.cta ? `<a class="btn-dark" href="${esc(a.meta.cta.split("|")[1])}">${esc(a.meta.cta.split("|")[0])} &rarr;</a>` : ""}
-</div><div class="art-hero-art">${heroSvg}</div></div>` : `<p class="acat reveal" style="margin-top:2.4rem">${esc(a.meta.category || "Article")}<span class="dot">&middot;</span>${a.minutes} min read${a.meta.date ? `<span class="dot">&middot;</span>${fmtDate(a.meta.date)}` : ""}${draft ? `<span class="tag closed">draft</span>` : ""}</p>
+<p class="acat reveal" style="margin-top:2.4rem">${esc(a.meta.category || "Article")}<span class="dot">&middot;</span>${a.minutes} min read${a.meta.date ? `<span class="dot">&middot;</span>${fmtDate(a.meta.date)}` : ""}${draft ? `<span class="tag closed">draft</span>` : ""}</p>
 <h1 class="article-title reveal">${esc(a.meta.title)}</h1>
-${a.meta.description ? `<p class="lede reveal">${esc(a.meta.description)}</p>` : ""}`}
-${heroSvg ? `<ul class="chips reveal">${[draft ? "Draft, not reviewed by maintainers yet" : "", `${a.minutes} min read`, a.meta.date ? fmtDate(a.meta.date) : "", ...(a.meta.chips ? a.meta.chips.split("|") : [])].filter(Boolean).map((c) => `<li>${esc(c.trim())}</li>`).join("")}</ul>` : draft ? `<p class="draft reveal">Draft: not yet reviewed by the project's maintainers, and not published anywhere else. Check the linked sources before relying on a detail.</p>` : ""}
+${a.meta.description ? `<p class="lede reveal">${esc(a.meta.description)}</p>` : ""}
+${draft ? `<p class="draft reveal">Draft: not yet reviewed by the project's maintainers, and not published anywhere else. Check the linked sources before relying on a detail.</p>` : ""}
 <article class="prose article" id="article">${marked.parse(a.body)}</article>
 ${project ? `<p class="reveal"><a class="more" href="../../orgs/${slug(project)}/index.html">${esc(orgName(project))}: contributions and notes &#8594;</a></p>` : ""}`;
   write(`dist/articles/${a.slug}/index.html`,
