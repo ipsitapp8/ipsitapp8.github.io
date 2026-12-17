@@ -17,7 +17,7 @@ const items = activity.items;
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const ownerOf = (repo) => repo.split("/")[0];
-const fmtDate = (iso) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+const fmtDate = (iso) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const slug = (s) => s.toLowerCase();
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 
@@ -69,6 +69,12 @@ const projects = [...owners.values()]
   });
 const projectOwners = new Set(projects.map((p) => p.owner));
 const orgName = (o) => config.orgs[o]?.name || o;
+const contactLinks = () => [
+  [config.github, "GitHub"], [config.linkedin, "LinkedIn"], [config.email && `mailto:${config.email}`, config.email],
+].filter(([u]) => u).map(([u, t]) => `<a href="${esc(u)}"${u.startsWith("mailto:") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${esc(t)}</a>`).join(" &middot; ");
+
+// Descriptions come from GitHub; drop community-invite links (Discord) that make no sense on a portfolio card.
+const cleanDescription = (d) => String(d || "").replace(/[,;.]?\s*(?:join (?:the|our) community\s*)?https?:\/\/(?:discord\.gg|discord\.com\/invite)\/\S+/gi, "").trim();
 
 // The ONE place the headline numbers come from. The hero, the contributions header and the
 // project cards all read from this object; nothing else counts things.
@@ -85,13 +91,14 @@ const writeupState = (owner) => {
   if (!body.trim()) return "none";
   return meta.draft === "true" ? "draft" : "ready";
 };
-const stateLabel = { none: "writing in progress", draft: "draft", ready: "write-up available" };
+// Only a finished write-up gets a label; empty or draft ones are simply not announced on the cards.
+const stateLabel = { ready: "write-up available" };
 
 const articles = existsSync("content/articles")
   ? readdirSync("content/articles").filter((f) => f.endsWith(".md")).map((f) => {
       const { meta, body } = readMarkdown(`content/articles/${f}`);
       const words = body.replace(/```[\s\S]*?```/g, "").split(/\s+/).filter(Boolean).length;
-      return { slug: f.replace(/\.md$/, ""), meta, body, minutes: Math.max(1, Math.round(words / 200)) };
+      return { slug: f.replace(/\.md$/, ""), meta, body, external: meta.url || "", minutes: Number(meta.minutes) || Math.max(1, Math.round(words / 200)) };
     }).sort((a, b) => (b.meta.date || "").localeCompare(a.meta.date || ""))
   : [];
 
@@ -117,7 +124,7 @@ function projectInfo(p) {
   }
   return {
     main, stack: stack.slice(0, 4),
-    description: main ? repoMeta[main].description : "",
+    description: main ? cleanDescription(repoMeta[main].description) : "",
     repoUrl: main ? repoMeta[main].url : `https://github.com/${p.owner}`,
     prsUrl: `https://github.com/pulls?q=${encodeURIComponent(`is:pr author:${config.user} org:${p.owner}`)}`,
   };
@@ -149,9 +156,9 @@ function shell({ title, depth, body, active = "", mermaid = false, description =
   <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
   <nav id="nav" aria-label="Main">${nav}</nav>
 </div>
-<div class="pstrip" aria-hidden="true"><div class="wrap pin"><div class="track"><div class="progress"></div></div><span class="plabel">0%</span></div></div></header>
+<div class="pstrip" aria-hidden="true"><div class="wrap pin"><div class="track"><div class="progress"></div></div></div></div></header>
 <main id="main" class="wrap">${body}</main>
-<footer class="wrap foot"><span>Contribution data from the GitHub API${activity.fetched ? `, fetched ${fmtDate(activity.fetched)}` : ""}.<span id="live-status"></span></span><span>Write-ups are my own understanding and may contain mistakes.</span></footer>
+<footer class="wrap foot"><span>Contribution data from the GitHub API${activity.fetched ? `, fetched ${fmtDate(activity.fetched)}` : ""}.<span id="live-status"></span></span><span>${contactLinks()}</span></footer>
 <script src="${root}/site.js" defer></script>
 ${mermaid ? `<script type="module">import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
 document.querySelectorAll("pre > code.language-mermaid").forEach((c) => { const d = document.createElement("div"); d.className = "mermaid"; d.textContent = c.textContent; c.parentElement.replaceWith(d); });
@@ -178,7 +185,7 @@ function row(it, { filterable = false } = {}) {
     : "";
   const what = it.type === "pr" ? "Pull request" : "Issue";
   const label = it.type === "pr" && it.draft && it.status === "open" ? "draft" : it.status;
-  const date = new Date(it.date).toLocaleDateString("en-US", { month: "short", day: "2-digit", year: "numeric" });
+  const date = new Date(it.date).toLocaleDateString("en-US", { month: "short", day: "2-digit", year: "numeric", timeZone: "UTC" });
   return `<li class="row"${attrs}><a class="rlink noext" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" aria-label="${what} ${it.number}, ${label}: ${esc(it.title)}. Opens on GitHub.">
 <span class="rrepo">${esc(it.repo).replace(/([/-])/g, "$1<wbr>")}</span>
 <span class="rnum">${it.type === "pr" ? ICON_PR : ICON_ISSUE}#${it.number}</span>
@@ -199,21 +206,34 @@ const STATUS_ICON = {
 };
 const byDateDesc = (a, b) => b.date.localeCompare(a.date);
 
+// A line on the card for chosen items (numbers in site.config.json). Status words come from the data, so they
+// cannot go stale; the "whileOpen" note is only shown while every listed item is still open.
+function highlightLine(p, h) {
+  const found = h.numbers.map((n) => p.items.find((i) => i.number === n)).filter(Boolean);
+  if (!found.length) return "";
+  const part = (i) => `<a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${i.type === "pr" ? "PR" : "issue"} #${i.number}</a> (${i.status})`;
+  const allOpen = found.every((i) => i.status === "open");
+  return `<p class="hl">${found.map(part).join(" and ")}: ${esc(h.note)}${allOpen && h.whileOpen ? " " + esc(h.whileOpen) : ""}</p>`;
+}
+
 // project card: the whole card is one link (stretched title link); the reveal panel's own links sit above it
 function projectCard(p, i) {
   const info = projectInfo(p), cfg = config.orgs[p.owner] || {}, st = writeupState(p.owner);
   const stack = info.stack.map((l) => `<li>${esc(l.name)} <i>${l.share}%</i></li>`).join("");
   const mp = mergedPrs(p).length, is = issuesOf(p).length;
+  const hl = cfg.highlight && highlightLine(p, cfg.highlight);
+  const extra = (cfg.links || []).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join("");
   return `<article class="card reveal" data-owner="${esc(p.owner)}" style="--d:${i * 70}ms">
 <span class="num">${String(i + 1).padStart(2, "0")}</span>
 <h3><a class="card-link" href="./orgs/${slug(p.owner)}/index.html">${esc(orgName(p.owner))}</a></h3>
 <p>${esc(cfg.blurb || "")}</p>
-<p class="meta"><span class="mcount"><strong>${mp}</strong> merged PR${mp === 1 ? "" : "s"} &middot; ${is} issue${is === 1 ? "" : "s"}</span> &middot; <span class="state">${stateLabel[st]}</span></p>
+<p class="meta"><span class="mcount"><strong>${mp}</strong> merged PR${mp === 1 ? "" : "s"} &middot; ${is} issue${is === 1 ? "" : "s"}</span> ${stateLabel[st] ? ` &middot; <span class="state">${stateLabel[st]}</span>` : ""}</p>
+${hl || ""}
 <span class="arrow" aria-hidden="true">&#8594;</span>
 <div class="more-info">
   ${info.description ? `<p class="desc">${esc(info.description)}</p>` : ""}
   ${stack ? `<ul class="stack" aria-label="Languages">${stack}</ul>` : ""}
-  <p class="links"><a href="${esc(info.repoUrl)}" target="_blank" rel="noopener noreferrer">Repository</a><a href="${esc(info.prsUrl)}" target="_blank" rel="noopener noreferrer">My PRs on GitHub</a></p>
+  <p class="links"><a href="${esc(info.repoUrl)}" target="_blank" rel="noopener noreferrer">Repository</a><a href="${esc(info.prsUrl)}" target="_blank" rel="noopener noreferrer">My PRs on GitHub</a>${extra}</p>
 </div></article>`;
 }
 
@@ -224,9 +244,10 @@ function chip(filterName, value, label, count, on = false) {
 // the contributions list with search, type filters and project filters (behaviour lives in site.js)
 function contributionsComponent() {
   const sorted = [...items].sort(byDateDesc);
-  const count = (f) => items.filter(f).length;
+  const oss = items.filter((i) => !isPersonal(ownerOf(i.repo)));
+  const count = (f) => oss.filter(f).length; // the type chips start in open-source mode
   const typeChips = [
-    chip("type", "all", "All", items.length, true),
+    chip("type", "all", "All", oss.length, true),
     chip("type", "merged", "Merged PRs", count((i) => i.type === "pr" && i.status === "merged")),
     chip("type", "open", "Open PRs", count((i) => i.type === "pr" && i.status === "open")),
     chip("type", "closed", "Closed PRs", count((i) => i.type === "pr" && i.status === "closed")),
@@ -235,15 +256,15 @@ function contributionsComponent() {
   const otherOwners = [...owners.values()].filter((o) => !isPersonal(o.owner) && !projectOwners.has(o.owner) && o.items.length);
   const opt = (value, label, n, on = false) => `<option value="${esc(value)}" data-label="${esc(label)}"${on ? " selected" : ""}>${esc(label)} (${n})</option>`;
   const projOptions = [
-    opt("oss", "All open source", count((i) => !isPersonal(ownerOf(i.repo))), true),
+    opt("oss", "All open source", oss.length, true),
     ...projects.map((p) => opt(p.owner, orgName(p.owner), p.items.length)),
     ...otherOwners.map((o) => opt(o.owner, orgName(o.owner), o.items.length)),
-    opt("personal", "Personal and team", count((i) => isPersonal(ownerOf(i.repo)))),
   ].join("");
   const ghUrl = `https://github.com/pulls?q=${encodeURIComponent(`is:pr author:${config.user}`)}`;
   return `
 <div class="fbar reveal">
   <label class="fl"><span>Repository</span><select id="project-select">${projOptions}</select></label>
+  <label class="fl toggle"><input type="checkbox" id="personal-toggle"><span>Personal and team projects <i>(${items.length - oss.length})</i></span></label>
   <div class="fl"><span id="type-label">Type</span><div class="seg" id="type-chips" role="group" aria-labelledby="type-label">${typeChips}</div></div>
   <label class="fl grow"><span class="sr">Search</span><span class="search">${svg('<circle cx="7" cy="7" r="4.5"/><path d="m10.500 10.500 3.500 3.500"/>', 16)}<input id="q" type="search" placeholder="Search contributions…" aria-label="Search contributions"></span></label>
   <label class="fl"><span>Sort by</span><select id="sort"><option value="new">Recent</option><option value="old">Oldest</option></select></label>
@@ -257,11 +278,15 @@ function contributionsComponent() {
 // article card in the writing section
 function articleCard(a, i) {
   const draft = a.meta.status !== "published";
-  return `<a class="acard reveal" style="--d:${i * 70}ms" href="./articles/${a.slug}/index.html">
+  const date = a.meta.date ? new Date(a.meta.date).toLocaleDateString("en-US", { month: "short", day: "2-digit", year: "numeric", timeZone: "UTC" }) : "";
+  const href = a.external ? esc(a.external) : `./articles/${a.slug}/index.html`;
+  const out = a.external ? ' target="_blank" rel="noopener noreferrer"' : "";
+  const tail = a.external ? `Published on ${esc(a.meta.site || "the web")} &middot; ${date}` : date;
+  return `<a class="acard reveal" style="--d:${i * 70}ms" href="${href}"${out}>
 <span class="atop"><span class="acatbox">${esc(a.meta.category || "Article")}</span><span class="amin">${a.minutes} min read</span></span>
 <h3>${esc(a.meta.title)}</h3>
 <p>${esc(a.meta.description || "")}</p>
-<span class="afoot"><span>${a.meta.date ? new Date(a.meta.date).toLocaleDateString("en-US", { month: "short", day: "2-digit", year: "numeric" }) : ""}${draft ? ` &middot; draft` : ""}</span><span class="aarr" aria-hidden="true">&#8594;</span></span></a>`;
+<span class="afoot"><span>${tail}</span><span class="aarr" aria-hidden="true">&#8594;</span></span></a>`;
 }
 
 // Selected Work card: your own repository, from GitHub data only
@@ -325,7 +350,7 @@ ${others.length ? `<h2 class="reveal">Open and closed pull requests, and issues<
 });
 
 // ---- article pages ----
-for (const a of articles) {
+for (const a of articles.filter((x) => !x.external)) {
   const draft = a.meta.status !== "published";
   const project = a.meta.project && projectOwners.has(a.meta.project) ? a.meta.project : "";
   const html = `
@@ -343,7 +368,8 @@ ${project ? `<p class="reveal"><a class="more" href="../../orgs/${slug(project)}
 // ---- home: one scrolling page ----
 const about = readMarkdown("content/about.md");
 const aboutHtml = marked.parse(about.body || "").replace(/<(\/?)h2/g, "<$1h3");
-const noteRows = projects.map((p) => {
+const inProgress = articles.filter((a) => a.meta.status !== "published");
+const noteRows = projects.filter((p) => writeupState(p.owner) === "ready").map((p) => {
   const st = writeupState(p.owner), cfg = config.orgs[p.owner] || {};
   return `<li class="reveal"><a class="wrow" href="./orgs/${slug(p.owner)}/index.html"><span class="wn">${esc(orgName(p.owner))}</span><span class="wd">${esc(cfg.blurb || "")}</span><span class="tag ${st === "ready" ? "merged" : "closed"}">${stateLabel[st]}</span></a></li>`;
 }).join("");
@@ -365,12 +391,13 @@ const home = `
     <h1 class="hero-title"><span class="line"><span>Hi, I&rsquo;m</span></span> <span class="line"><span class="uline">Ipsita.</span></span></h1>
     <p class="lede reveal" style="--d:300ms">${esc(config.intro || config.tagline)}</p>
     <div class="cta reveal" style="--d:400ms"><a class="btn solid" href="#projects">See the projects <span aria-hidden="true">&rarr;</span></a><a class="btn" href="#contributions">All contributions</a></div>
+    <p class="contact reveal" style="--d:480ms">${contactLinks()}</p>
   </div>
   <div class="hero-art reveal" style="--d:300ms" aria-hidden="true">${HERO_ART}</div>
 </section>
 <div class="statrow big reveal">
-  <div><b data-stat="mergedPrs" data-count="${stats.mergedPrs}">${stats.mergedPrs}</b><span>merged PRs in open-source projects</span></div>
-  <div><b data-stat="projects" data-count="${stats.projects}">${stats.projects}</b><span>open-source projects</span></div>
+  <div><b data-stat="mergedPrs" data-count="${stats.mergedPrs}">${stats.mergedPrs}</b><span>merged PRs in open-source orgs</span></div>
+  <div><b data-stat="projects" data-count="${stats.projects}">${stats.projects}</b><span>open-source orgs</span></div>
   <div><b data-stat="issues" data-count="${stats.issues}">${stats.issues}</b><span>issues opened</span></div>
 </div>
 <script type="application/json" id="live-cfg">${JSON.stringify({
@@ -400,16 +427,18 @@ const home = `
 <section id="writing" data-section class="bigsec">
   <div class="sec-head split reveal"><div><p class="seyebrow">Writing</p><h2>Technical Writing</h2></div>
   <p class="lede">Notes and write-ups of what I understood while building and contributing.</p></div>
-  <div class="acards">${articles.map(articleCard).join("")}</div>
-  <h3 class="reveal subhead">Project write-ups</h3>
-  <ul class="wlist">${noteRows}</ul>
+  <div class="acards">${articles.filter((a) => a.meta.status === "published").map(articleCard).join("")}</div>
+  ${inProgress.length ? `<h3 class="reveal subhead">In progress</h3>
+  <div class="acards">${inProgress.map(articleCard).join("")}</div>` : ""}
+  ${noteRows ? `<h3 class="reveal subhead">Project write-ups</h3>
+  <ul class="wlist">${noteRows}</ul>` : ""}
   <p class="draft reveal">These are learning notes written as I go. If something is wrong, the project's own documentation wins, and I would like to know.</p>
 </section>
 
 <section id="about" data-section>
   <h2 class="reveal">About</h2>
   <div class="prose about reveal">${aboutHtml}</div>
-  <p class="reveal"><a href="${esc(config.github)}" target="_blank" rel="noopener noreferrer">GitHub: ${esc(config.user)}</a></p>
+  <p class="reveal">${contactLinks()}</p>
 </section>`;
 write("dist/index.html", shell({ title: config.title, depth: 0, body: home, active: "top" }));
 

@@ -22,6 +22,16 @@ const openRaw = searchPrs("--state", "open");
 const closedRaw = searchPrs("--state", "closed");
 const mergedUrls = new Set(mergedRaw.map((p) => p.url));
 
+// GitHub's search index can lag and list a merged PR as merely "closed" (it did for CurvineIO/curvine#1776).
+// So every closed PR is checked once against the pull-request API, which is the source of truth for merged_at.
+const mergedAtOf = {};
+for (const p of closedRaw.filter((p) => !mergedUrls.has(p.url))) {
+  try {
+    const at = gh(["api", `repos/${p.repository.nameWithOwner}/pulls/${p.number}`, "--jq", "{m: .merged_at}"]).m;
+    if (at) { mergedAtOf[p.url] = at; mergedUrls.add(p.url); }
+  } catch (e) { console.warn(`Could not verify ${p.url}: ${e.message.split("\n")[0]}`); }
+}
+
 const toItem = (p, status, date) => ({
   type: "pr", status, repo: p.repository.nameWithOwner, number: p.number,
   title: p.title, url: p.url, date, draft: Boolean(p.isDraft),
@@ -30,6 +40,7 @@ const toItem = (p, status, date) => ({
 const items = [
   ...mergedRaw.map((p) => toItem(p, "merged", p.closedAt)),
   ...openRaw.map((p) => toItem(p, "open", p.createdAt)),
+  ...closedRaw.filter((p) => mergedAtOf[p.url]).map((p) => toItem(p, "merged", mergedAtOf[p.url])),
   ...closedRaw.filter((p) => !mergedUrls.has(p.url)).map((p) => toItem(p, "closed", p.closedAt)),
 ];
 
