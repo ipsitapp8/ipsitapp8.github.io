@@ -222,7 +222,9 @@ function projectCard(p, i) {
   const stack = info.stack.map((l) => `<li>${esc(l.name)} <i>${l.share}%</i></li>`).join("");
   const mp = mergedPrs(p).length, is = issuesOf(p).length;
   const hl = cfg.highlight && highlightLine(p, cfg.highlight);
-  const extra = (cfg.links || []).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join("");
+  const hlLinks = (cfg.highlight ? cfg.highlight.numbers.map((n) => p.items.find((i) => i.number === n)).filter(Boolean) : [])
+    .map((i) => `<a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${i.type === "pr" ? "PR" : "Issue"} #${i.number}</a>`).join("");
+  const extra = hlLinks + (cfg.links || []).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join("");
   return `<article class="card reveal" data-owner="${esc(p.owner)}" style="--d:${i * 70}ms">
 <span class="num">${String(i + 1).padStart(2, "0")}</span>
 <h3><a class="card-link" href="./orgs/${slug(p.owner)}/index.html">${esc(orgName(p.owner))}</a></h3>
