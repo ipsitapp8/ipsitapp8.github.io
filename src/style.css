@@ -418,5 +418,5 @@ select:focus-visible, #q:focus-visible { outline: 2px solid var(--ink); outline-
 .fl.toggle { gap: 8px; cursor: pointer; font-size: .9rem; font-weight: 500; }
 .fl.toggle input { width: 16px; height: 16px; accent-color: var(--ink); cursor: pointer; }
 .fl.toggle i { font-style: normal; opacity: .85; }
-.card .hl { position: relative; z-index: 3; margin: .6rem 0 0; font-size: .84rem; line-height: 1.5; }
+.card .hl { position: relative; z-index: 1; margin: .6rem 0 0; font-size: .84rem; line-height: 1.5; }
 .card .hl a { color: inherit; text-underline-offset: 3px; }
