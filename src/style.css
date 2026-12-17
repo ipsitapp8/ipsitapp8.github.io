@@ -410,3 +410,13 @@ select:focus-visible, #q:focus-visible { outline: 2px solid var(--ink); outline-
 .gtag { display: inline-block; font: 600 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; background: var(--soft); border: 1px solid var(--hair); padding: 1px 8px; margin-right: 6px; }
 .js .layer-panel:not(.on) { display: none; }
 .js .layer-panel.on { animation: pagein .3s var(--ease) both; }
+
+/* contact links, "In progress" group, personal-and-team toggle, card highlight line */
+.contact { margin: 1.4rem 0 0; font-size: .92rem; color: var(--muted); }
+.contact a { color: inherit; text-underline-offset: 3px; }
+.foot a { color: inherit; text-underline-offset: 3px; }
+.fl.toggle { gap: 8px; cursor: pointer; font-size: .9rem; font-weight: 500; }
+.fl.toggle input { width: 16px; height: 16px; accent-color: var(--ink); cursor: pointer; }
+.fl.toggle i { font-style: normal; opacity: .85; }
+.card .hl { position: relative; z-index: 3; margin: .6rem 0 0; font-size: .84rem; line-height: 1.5; }
+.card .hl a { color: inherit; text-underline-offset: 3px; }

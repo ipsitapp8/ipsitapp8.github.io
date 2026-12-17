@@ -152,6 +152,36 @@
     "score": 14.3
   },
   {
+    "name": "gemara-windows-crlf-poc",
+    "title": "Gemara on Windows",
+    "url": "https://github.com/ipsitapp8/gemara-windows-crlf-poc",
+    "homepage": "",
+    "stars": 0,
+    "commits": 7,
+    "description": "Reproducible Windows CRLF experiment for gemaraproj/gemara#721 (core.autocrlf vs make test, tidycheck, cuefmtcheck)",
+    "language": "Python",
+    "languages": [
+      {
+        "name": "Python",
+        "share": 41
+      },
+      {
+        "name": "PowerShell",
+        "share": 37
+      },
+      {
+        "name": "Go",
+        "share": 22
+      }
+    ],
+    "pushedAt": "2026-12-16T20:03:43Z",
+    "createdAt": "2026-12-16T13:59:11Z",
+    "sizeKb": 1077,
+    "readmeChars": 3737,
+    "eligible": true,
+    "score": 12.1
+  },
+  {
     "name": "rl-environment",
     "title": "Warehouse OpenEnv",
     "url": "https://github.com/ipsitapp8/rl-environment",
@@ -204,6 +234,32 @@
     "score": 11.5
   },
   {
+    "name": "ipsita-site",
+    "title": "ipsita-site",
+    "url": "https://github.com/ipsitapp8/ipsita-site",
+    "homepage": "",
+    "stars": 0,
+    "commits": 13,
+    "description": "Personal portfolio: projects, open-source contributions and write-ups",
+    "language": "JavaScript",
+    "languages": [
+      {
+        "name": "JavaScript",
+        "share": 69
+      },
+      {
+        "name": "CSS",
+        "share": 31
+      }
+    ],
+    "pushedAt": "2026-12-13T06:39:39Z",
+    "createdAt": "2026-12-11T17:35:39Z",
+    "sizeKb": 94,
+    "readmeChars": 650,
+    "eligible": true,
+    "score": 9.6
+  },
+  {
     "name": "CareerOS-AI",
     "title": "CareerOS AI",
     "url": "https://github.com/ipsitapp8/CareerOS-AI",
@@ -228,32 +284,6 @@
     "readmeChars": 26509,
     "eligible": true,
     "score": 9.4
-  },
-  {
-    "name": "hami-placement-lab",
-    "title": "HAMi placement policy lab",
-    "url": "https://github.com/ipsitapp8/hami-placement-lab",
-    "homepage": "",
-    "stars": 0,
-    "commits": 5,
-    "description": "Reproduce HAMi's binpack/spread scheduling policies on a laptop with no GPU",
-    "language": "JavaScript",
-    "languages": [
-      {
-        "name": "JavaScript",
-        "share": 56
-      },
-      {
-        "name": "Shell",
-        "share": 44
-      }
-    ],
-    "pushedAt": "2026-08-17T07:24:45Z",
-    "createdAt": "2026-08-16T17:03:54Z",
-    "sizeKb": 20,
-    "readmeChars": 7928,
-    "eligible": true,
-    "score": 7.9
   },
   {
     "name": "dividendtracker",
@@ -284,6 +314,32 @@
     "readmeChars": 3095,
     "eligible": true,
     "score": 7.3
+  },
+  {
+    "name": "hami-placement-lab",
+    "title": "HAMi placement policy lab",
+    "url": "https://github.com/ipsitapp8/hami-placement-lab",
+    "homepage": "",
+    "stars": 0,
+    "commits": 5,
+    "description": "Reproduce HAMi's binpack/spread scheduling policies on a laptop with no GPU",
+    "language": "JavaScript",
+    "languages": [
+      {
+        "name": "JavaScript",
+        "share": 56
+      },
+      {
+        "name": "Shell",
+        "share": 44
+      }
+    ],
+    "pushedAt": "2026-08-17T07:24:45Z",
+    "createdAt": "2026-08-16T17:03:54Z",
+    "sizeKb": 20,
+    "readmeChars": 7928,
+    "eligible": true,
+    "score": 6.9
   },
   {
     "name": "warehouse-RL-enviroment",

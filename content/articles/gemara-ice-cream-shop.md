@@ -201,4 +201,4 @@ I am a newcomer contributor, not a Gemara maintainer. I validated the six exampl
 
 - The [model pages](https://gemara.openssf.org/model/) for the official wording of each layer.
 - The [`gemaraproj/gemara` repository](https://github.com/gemaraproj/gemara), especially `CONTRIBUTING.md` and the `test/test-data` folder, which is full of good and bad example files.
-- My longer technical write-up, [Understanding Gemara](../understanding-gemara/index.html).
+- My longer technical write-up, [Understanding Gemara](https://dev.to/ipsitapp8/understanding-gemara-its-model-schemas-and-your-first-control-catalog-2f9b).

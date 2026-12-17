@@ -1,9 +1,12 @@
 ---
-title: Understanding Gemara: Exploring Machine-Readable Governance Through a Contributor's Perspective
+title: Understanding Gemara: Its Model, Schemas, and Your First Control Catalog
 category: Technical article
 description: What Gemara's seven-layer model, CUE schemas and SDKs look like to a newcomer, with a validated walkthrough and a note on what validation does not prove.
-date: 2026-12-11
-status: draft
+date: 2026-12-14
+status: published
+url: https://dev.to/ipsitapp8/understanding-gemara-its-model-schemas-and-your-first-control-catalog-2f9b
+site: dev.to
+minutes: 7
 project: gemaraproj
 ---
 > **Draft, not an official project document.** I am a newcomer contributor, not a Gemara maintainer. Facts below were checked against `gemaraproj/gemara` at `main` (commit `266eeb5`), `go-gemara` at `3ef3eef`, the published schema module `v1.6.0`, and `cue` v0.15.1, on 10–11 December 2026. Gemara is moving quickly, so check the linked sources before relying on any detail.

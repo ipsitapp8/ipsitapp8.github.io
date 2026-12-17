@@ -81,13 +81,24 @@ for (const file of htmlFiles) {
   }
 }
 console.log(`  checked ${internal} internal links in ${htmlFiles.length} pages`);
-ok(htmlFiles.some((f) => f.endsWith("understanding-gemara\\index.html") || f.endsWith("understanding-gemara/index.html")), "article page exists");
+ok(htmlFiles.some((f) => /gemara-ice-cream-shop[\\/]index\.html$/.test(f)), "in-progress article page exists");
 for (const f of ["contributions", "writing", "about"]) ok(/location\.replace/.test(readFileSync(`dist/${f}.html`, "utf8")), `${f}.html redirects to the home section`);
 // external links must be new-tab safe
 const unsafe = [...home.matchAll(/<a [^>]*href="https?:[^>]*>/g)].filter((m) => /target="_blank"/.test(m[0]) && !/rel="noopener noreferrer"/.test(m[0]));
 ok(unsafe.length === 0, `${unsafe.length} external links open a new tab without rel="noopener noreferrer"`);
 // no pretend published URL for the article
-ok(!/status: published/.test(readFileSync("content/articles/understanding-gemara.md", "utf8")), "Gemara article is still marked draft");
+for (const f of ["understanding-gemara", "three-checks-failed"]) {
+  const md = readFileSync(`content/articles/${f}.md`, "utf8");
+  const url = (md.match(/^url: (.+)$/m) || [])[1];
+  ok(/^status: published$/m.test(md) && /^https:\/\/dev\.to\/ipsitapp8\//.test(url || ""), `${f} is published and links to dev.to`);
+  ok(home.includes(`href="${url}" target="_blank" rel="noopener noreferrer"`), `the Writing section links to ${url}`);
+}
+// things that were removed on purpose
+for (const [re, what] of [[/discord\.(gg|com)/i, "a Discord invite"], [/may contain mistakes/, "the \"may contain mistakes\" footer"], [/class="plabel"/, "the 0% label"], [/writing in progress/, "\"writing in progress\" labels"]]) ok(!re.test(home), `home page has no ${what}`);
+ok(!/>draft</.test(home.replace(/<li class="row"[\s\S]*?<\/li>/g, "")), "no \"draft\" label outside contribution rows");
+ok(home.includes("mailto:" + config.email) && home.includes(config.linkedin), "email and LinkedIn are on the page");
+ok(/PR<\/a>|PR #751/.test(home) || />PR #751</.test(home), "Gemara card names PR #751");
+ok(home.includes("gemara-windows-crlf-poc"), "Gemara card links to the evidence repo");
 
 /* 4. browser */
 section("4. browser (headless)");
@@ -131,7 +142,7 @@ addEventListener("DOMContentLoaded", () => setTimeout(async () => { try {
   click('#type-chips [data-type="closed"]'); out.closed = shown();
   click('#type-chips [data-type="issue"]'); out.issue = shown();
   click('#type-chips [data-type="all"]'); pick("open-telemetry"); out.otel = shown();
-  pick("personal"); click('#type-chips [data-type="merged"]'); out.personalMerged = shown();
+  pick("oss"); { const pt = $("#personal-toggle"); pt.click(); click('#type-chips [data-type="merged"]'); out.personalMerged = shown(); out.personalLabel = $("#shown").textContent; out.selectDisabled = $("#project-select").disabled; pt.click(); out.afterToggleOff = shown(); }
   pick("oss"); click('#type-chips [data-type="all"]');
   $("#q").value = "dependabot"; $("#q").dispatchEvent(new Event("input")); out.search = shown();
   $("#q").value = "zzzz-nothing"; $("#q").dispatchEvent(new Event("input")); out.none = shown(); out.emptyVisible = !$("#empty").hidden;
@@ -185,6 +196,9 @@ addEventListener("DOMContentLoaded", () => setTimeout(async () => { try {
     ok(r.issue === expect.issue, `Issues filter shows ${r.issue}, expected ${expect.issue}`);
     ok(r.otel === expect.otel, `OpenTelemetry filter shows ${r.otel}, expected ${expect.otel}`);
     ok(r.personalMerged === expect.personalMerged, `Personal+merged shows ${r.personalMerged}, expected ${expect.personalMerged}`);
+    ok(/personal and team projects \(not open source\)/.test(r.personalLabel), `personal mode is labelled: "${r.personalLabel}"`);
+    ok(r.selectDisabled === true, "the repository select is disabled while the personal toggle is on");
+    ok(r.afterToggleOff === expect.merged, `turning the toggle off returns to open source (${r.afterToggleOff}, expected ${expect.merged})`);
     ok(r.search === expect.search, `search "dependabot" shows ${r.search}, expected ${expect.search}`);
     ok(r.none === 0 && r.emptyVisible, "an impossible search shows the empty message");
     ok(r.reset === expect.default, "clearing the search restores the list");

@@ -1,7 +1,117 @@
 {
   "user": "ipsitapp8",
-  "fetched": "2026-12-11T15:58:29.936Z",
+  "fetched": "2026-12-17T08:22:05.549Z",
   "items": [
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsitapp8.github.io",
+      "number": 5,
+      "title": "fix(writing): make the ice cream explainer plain",
+      "url": "https://github.com/ipsitapp8/ipsitapp8.github.io/pull/5",
+      "date": "2026-12-13T06:39:36Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsita-site",
+      "number": 5,
+      "title": "fix(writing): make the ice cream explainer plain",
+      "url": "https://github.com/ipsitapp8/ipsita-site/pull/5",
+      "date": "2026-12-13T06:39:40Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsitapp8.github.io",
+      "number": 4,
+      "title": "fix(writing): remove pastel colours from ice cream explainer",
+      "url": "https://github.com/ipsitapp8/ipsitapp8.github.io/pull/4",
+      "date": "2026-12-13T06:33:40Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsita-site",
+      "number": 4,
+      "title": "fix(writing): remove pastel colours from ice cream explainer",
+      "url": "https://github.com/ipsitapp8/ipsita-site/pull/4",
+      "date": "2026-12-13T06:33:49Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsitapp8.github.io",
+      "number": 3,
+      "title": "feat(writing): pastel touches and better drawings for ice cream explainer",
+      "url": "https://github.com/ipsitapp8/ipsitapp8.github.io/pull/3",
+      "date": "2026-12-12T20:49:49Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsita-site",
+      "number": 3,
+      "title": "feat(writing): pastel touches and better drawings for ice cream explainer",
+      "url": "https://github.com/ipsitapp8/ipsita-site/pull/3",
+      "date": "2026-12-12T20:49:52Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsitapp8.github.io",
+      "number": 2,
+      "title": "feat(writing): redesign ice cream explainer, clarify layer 4",
+      "url": "https://github.com/ipsitapp8/ipsitapp8.github.io/pull/2",
+      "date": "2026-12-12T20:44:00Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsita-site",
+      "number": 2,
+      "title": "feat(writing): redesign ice cream explainer, clarify layer 4",
+      "url": "https://github.com/ipsitapp8/ipsita-site/pull/2",
+      "date": "2026-12-12T20:44:04Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsitapp8.github.io",
+      "number": 1,
+      "title": "feat(writing): add Gemara ice cream shop explainer",
+      "url": "https://github.com/ipsitapp8/ipsitapp8.github.io/pull/1",
+      "date": "2026-12-12T20:07:13Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/ipsita-site",
+      "number": 1,
+      "title": "feat(writing): add Gemara ice cream shop explainer",
+      "url": "https://github.com/ipsitapp8/ipsita-site/pull/1",
+      "date": "2026-12-12T20:11:33Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "ipsitapp8/gemara",
+      "number": 1,
+      "title": "docs(blog): add contributor journey post with layout-fixed architecture diagram",
+      "url": "https://github.com/ipsitapp8/gemara/pull/1",
+      "date": "2026-12-12T19:43:31Z",
+      "draft": false
+    },
     {
       "type": "pr",
       "status": "merged",
@@ -10,6 +120,16 @@
       "title": "chore(deps): point dependabot at cmd and test go modules",
       "url": "https://github.com/gemaraproj/gemara/pull/710",
       "date": "2026-12-10T14:01:23Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 2872,
+      "title": "fix(cli): reject octal modes above 7777 in cv fs chmod",
+      "url": "https://github.com/CurvineIO/curvine/pull/2872",
+      "date": "2026-12-13T04:28:50Z",
       "draft": false
     },
     {
@@ -1615,11 +1735,21 @@
     {
       "type": "pr",
       "status": "open",
-      "repo": "CurvineIO/curvine",
-      "number": 2872,
-      "title": "fix(cli): reject octal modes above 7777 in cv fs chmod",
-      "url": "https://github.com/CurvineIO/curvine/pull/2872",
-      "date": "2026-12-09T19:49:04Z",
+      "repo": "gemaraproj/gemara",
+      "number": 751,
+      "title": "fix: pin LF line endings for CUE files and CLI golden data",
+      "url": "https://github.com/gemaraproj/gemara/pull/751",
+      "date": "2026-12-13T14:45:36Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "open",
+      "repo": "ipsitapp8/pvtr",
+      "number": 1,
+      "title": "docs: tighten wording in CONTRIBUTING intro",
+      "url": "https://github.com/ipsitapp8/pvtr/pull/1",
+      "date": "2026-12-13T06:34:39Z",
       "draft": false
     },
     {
@@ -1686,20 +1816,20 @@
       "type": "pr",
       "status": "open",
       "repo": "kubernetes-sigs/headlamp",
-      "number": 5204,
-      "title": "fix: resolve Rules of Hooks violation in ConfigMap Details",
-      "url": "https://github.com/kubernetes-sigs/headlamp/pull/5204",
-      "date": "2026-04-23T10:28:31Z",
-      "draft": false
-    },
-    {
-      "type": "pr",
-      "status": "open",
-      "repo": "kubernetes-sigs/headlamp",
       "number": 4908,
       "title": "Use monospace font for xterm terminal and logs",
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/4908",
       "date": "2026-03-18T04:55:31Z",
+      "draft": false
+    },
+    {
+      "type": "pr",
+      "status": "merged",
+      "repo": "CurvineIO/curvine",
+      "number": 1776,
+      "title": "docs(config): document master log rotation options (#925)",
+      "url": "https://github.com/CurvineIO/curvine/pull/1776",
+      "date": "2026-10-18T13:18:15Z",
       "draft": false
     },
     {
@@ -1730,16 +1860,6 @@
       "title": "fix(fuse): create and restore hot-restart state files privately (#1398)",
       "url": "https://github.com/CurvineIO/curvine/pull/1777",
       "date": "2026-11-28T03:44:41Z",
-      "draft": false
-    },
-    {
-      "type": "pr",
-      "status": "closed",
-      "repo": "CurvineIO/curvine",
-      "number": 1776,
-      "title": "docs(config): document master log rotation options (#925)",
-      "url": "https://github.com/CurvineIO/curvine/pull/1776",
-      "date": "2026-10-18T13:18:15Z",
       "draft": false
     },
     {
@@ -1951,6 +2071,16 @@
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/5233",
       "date": "2026-06-09T00:51:07Z",
       "draft": true
+    },
+    {
+      "type": "pr",
+      "status": "closed",
+      "repo": "kubernetes-sigs/headlamp",
+      "number": 5204,
+      "title": "fix: resolve Rules of Hooks violation in ConfigMap Details",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/5204",
+      "date": "2026-12-11T16:25:49Z",
+      "draft": false
     },
     {
       "type": "pr",

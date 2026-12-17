@@ -95,7 +95,7 @@
     const q = $("#q"), shown = $("#shown"), empty = $("#empty");
     const state = { type: "all", project: "oss", page: 1 };
     let order = rows; // newest first, as built; "Oldest" reverses it
-    const PAGE_SIZE = 5, pager = $("#pager"), select = $("#project-select");
+    const PAGE_SIZE = 5, pager = $("#pager"), select = $("#project-select"), personal = $("#personal-toggle");
 
     // [‹] 1 2 3 … 17 [›]  (previous is hidden on the first page, next on the last)
     function renderPager(pages) {
@@ -148,8 +148,10 @@
       renderPager(pages);
       $$("#type-chips .chip").forEach((c) => { c.querySelector("i").textContent = countType(c.dataset.type, t); });
       for (const o of select.options) o.textContent = `${o.dataset.label} (${countProject(o.value, t)})`;
+      if (personal) personal.nextElementSibling.querySelector("i").textContent = `(${countProject("personal", t)})`;
       shown.dataset.total = n;
-      shown.textContent = n ? `Showing ${start + 1}–${start + visible.size} of ${n} contributions` : "No contributions";
+      const kind = state.project === "personal" ? " in my personal and team projects (not open source)" : "";
+      shown.textContent = n ? `Showing ${start + 1}–${start + visible.size} of ${n} contributions${kind}` : `No contributions${kind}`;
       empty.hidden = n !== 0;
     }
     $$("#type-chips .chip").forEach((c) => c.addEventListener("click", () => {
@@ -158,6 +160,11 @@
       apply();
     }));
     select.addEventListener("change", () => { state.project = select.value; state.page = 1; apply(); });
+    // Personal and team repositories are never mixed into the open-source list: this switches to them and back.
+    if (personal) personal.addEventListener("change", () => {
+      state.project = personal.checked ? "personal" : select.value; select.disabled = personal.checked;
+      state.page = 1; apply();
+    });
     $("#sort").addEventListener("change", (e) => {
       order = e.target.value === "old" ? [...rows].reverse() : rows;
       list.append(...order); // keep the DOM order = reading order for keyboard and screen readers

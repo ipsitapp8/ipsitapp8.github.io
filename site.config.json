@@ -3,6 +3,8 @@
   "title": "Ipsita Priyadarsini Panda",
   "tagline": "Open-source contributions, and what I learned from each project.",
   "github": "https://github.com/ipsitapp8",
+  "linkedin": "https://www.linkedin.com/in/ipsita-priyadarsini-panda-3a570b366",
+  "email": "ipsitapp8@gmail.com",
   "intro": "A developer who loves building useful systems, contributing to open source, and learning in public.",
   "_projects": "Own (non-fork) repositories are ranked in data/projects.json by commits, size, a live demo, stars, a real README and recent activity. The top 'count' are shown as Selected Work. Put repo names in 'pin' to force a choice and its order, and in 'hide' to exclude one. 'overrides' replaces a title or description when the README gives a poor one.",
   "projects": {
@@ -10,8 +12,12 @@
     "pin": [],
     "hide": [],
     "overrides": {
-      "kahosuno": { "description": "Live phone-call translation between Kannada and Hindi, with a scam shield for OTP, KYC and 'digital arrest' fraud." },
-      "vaaanigaurd": { "description": "A hackathon prototype for risk-adaptive verification of high-risk financial voice interactions, built on synthetic data." }
+      "kahosuno": {
+        "description": "Live phone-call translation between Kannada and Hindi, with a scam shield for OTP, KYC and 'digital arrest' fraud."
+      },
+      "vaaanigaurd": {
+        "description": "A hackathon prototype for risk-adaptive verification of high-risk financial voice interactions, built on synthetic data."
+      }
     }
   },
   "_note": "'featured' orgs get their own page and appear first, in this order. Any other owner that is not listed under 'personalOwners' is treated as an open-source org too. 'personalOwners' are your own account plus team/hackathon repos; they appear in a short 'Personal and team projects' list instead of getting org pages.",
@@ -34,7 +40,21 @@
   "orgs": {
     "gemaraproj": {
       "name": "Gemara (OpenSSF)",
-      "blurb": "A machine-readable GRC engineering model and CUE schemas."
+      "blurb": "A machine-readable GRC engineering model and CUE schemas.",
+      "highlight": {
+        "numbers": [
+          721,
+          751
+        ],
+        "note": "Windows line-ending failures on a fresh checkout, with a two-line .gitattributes fix.",
+        "whileOpen": "CI passes, one contributor approval, waiting for a maintainer."
+      },
+      "links": [
+        {
+          "label": "Evidence repo",
+          "url": "https://github.com/ipsitapp8/gemara-windows-crlf-poc"
+        }
+      ]
     },
     "open-telemetry": {
       "name": "OpenTelemetry",

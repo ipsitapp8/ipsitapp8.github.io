@@ -6,39 +6,15 @@
     "languages": [
       {
         "name": "Go",
-        "share": 72
+        "share": 73
       },
       {
         "name": "CUE",
-        "share": 26
+        "share": 25
       },
       {
         "name": "Makefile",
         "share": 2
-      }
-    ],
-    "topics": []
-  },
-  "open-telemetry/opentelemetry-go-compile-contrib": {
-    "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib",
-    "description": "OpenTelemetry Go Compile Contrib",
-    "language": "Go",
-    "languages": [
-      {
-        "name": "Go",
-        "share": 98
-      },
-      {
-        "name": "Makefile",
-        "share": 2
-      },
-      {
-        "name": "Jinja",
-        "share": 0
-      },
-      {
-        "name": "Shell",
-        "share": 0
       }
     ],
     "topics": []
@@ -86,6 +62,30 @@
       "vllm-plugins"
     ]
   },
+  "open-telemetry/opentelemetry-go-compile-contrib": {
+    "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib",
+    "description": "OpenTelemetry Go Compile Contrib",
+    "language": "Go",
+    "languages": [
+      {
+        "name": "Go",
+        "share": 98
+      },
+      {
+        "name": "Makefile",
+        "share": 2
+      },
+      {
+        "name": "Jinja",
+        "share": 0
+      },
+      {
+        "name": "Shell",
+        "share": 0
+      }
+    ],
+    "topics": []
+  },
   "open-telemetry/opentelemetry-go-compile-instrumentation": {
     "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation",
     "description": "OpenTelemetry Go Compile Instrumentation",
@@ -113,11 +113,11 @@
     "languages": [
       {
         "name": "Go",
-        "share": 58
+        "share": 57
       },
       {
         "name": "Shell",
-        "share": 37
+        "share": 38
       },
       {
         "name": "Makefile",
@@ -141,11 +141,11 @@
       },
       {
         "name": "CSS",
-        "share": 23
+        "share": 24
       },
       {
         "name": "TypeScript",
-        "share": 3
+        "share": 2
       },
       {
         "name": "Shell",
@@ -198,11 +198,11 @@
     "languages": [
       {
         "name": "Go",
-        "share": 74
+        "share": 76
       },
       {
         "name": "TypeScript",
-        "share": 20
+        "share": 19
       },
       {
         "name": "Python",
@@ -391,7 +391,7 @@
       },
       {
         "name": "JavaScript",
-        "share": 5
+        "share": 4
       },
       {
         "name": "Jinja",
@@ -421,7 +421,7 @@
       },
       {
         "name": "HTML",
-        "share": 27
+        "share": 28
       },
       {
         "name": "SCSS",
